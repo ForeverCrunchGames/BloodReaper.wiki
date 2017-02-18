@@ -11,7 +11,7 @@ Transcurrido en un fantástico y extraño mundo de islas flotantes donde nuestra
 ***
 INDEX AMB LINKS ALS APARTATS
 
-## Game Design Document
+## [Game Design Document] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document)
 ## Arte
 ## Historia
 
