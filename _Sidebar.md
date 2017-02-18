@@ -1,1 +1,1 @@
-GDD - Game Document Design
+Game Document Design
