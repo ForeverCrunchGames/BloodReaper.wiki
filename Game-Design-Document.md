@@ -4,7 +4,7 @@
 * Mecánicas.
  * Cámaras.
  * Controles.
-   * fuck u 
+ * fuck u 
 * Elementos del juego.
  * Enemigos y otros personajes.
  * Items.
