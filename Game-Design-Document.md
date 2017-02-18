@@ -7,7 +7,7 @@ Transcurrido en un fantástico y extraño mundo de islas flotantes donde nuestra
 Tu objetivo es llegar al final del nivel antes que la espada te quite todos los puntos de vida, para ello tendrás que moverte rápido por el nivel, coordinando los saltos entre las diferentes plataformas y paredes estratégicamente puestas, a la vez tendrás que matar Pronaks para absorber su sangre y recibir puntos de vida extra, intentando recibir el mínimo daño posible.
 A lo largo de los niveles encontraras generadores de Pronaks que deberás destruir para parar su generación y determinar un punto de descanso y guardado. Hay la posibilidad de hacer combos para obtener aún mas vida y poder llegar a sitios escondidos en el nivel para encontrar secretos.
 
-# Historia - Versión corta.
+# [Historia - Versión corta]()
 
 Nuestro protagonista Lidric, es uno de los mejores mercenarios de la región de islas flotantes de Eros y trabaja para un tipo de alto están en una misión que consiste en terminar con el epicentro de una plaga que está arrasando con todo el norte de la región, los Pronaks. 
 
