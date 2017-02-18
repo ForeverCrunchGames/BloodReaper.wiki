@@ -1,1 +1,1 @@
-Game Document Design
+Game Design Document
