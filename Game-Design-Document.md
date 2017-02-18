@@ -4,6 +4,7 @@
 * Mecánicas.
  * Cámaras.
  * Controles.
+   * fuck u 
 * Elementos del juego.
  * Enemigos y otros personajes.
  * Items.
@@ -14,4 +15,11 @@
 * Extra:
  * Storyboard.
  * Análisis de negocio.
+
+#Introduction
+
+
+
+
+
 
