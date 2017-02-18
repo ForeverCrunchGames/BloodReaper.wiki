@@ -6,7 +6,7 @@ Transcurrido en un fantástico y extraño mundo de islas flotantes donde nuestra
 
 ***
 
-## Game Design Document - GDD
+## Game Design Document
 ## Arte
 ## Historia
 
