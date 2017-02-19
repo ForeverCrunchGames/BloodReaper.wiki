@@ -29,7 +29,7 @@
    * Island 1
    * Island 2
    * Island 3
-* History 
+* [History] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#lore) 
 * World description
 * Extra:
  * Storyboard.
