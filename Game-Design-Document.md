@@ -96,17 +96,19 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ##Screens
 
-###Screen 01
+###Main Menu
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_03.png)
 
-###Screen 01
+###New Game Screen
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_02.png)
 
-###Screen 01
+###Level Selection Screen
+ 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png) 
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png)
+###Options Screen
 
 ###Screens flow
 
