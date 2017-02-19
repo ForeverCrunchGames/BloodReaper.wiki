@@ -30,7 +30,7 @@ Bloody, Fast, Deep Lore
 ####Aesthetic:
 Cartoon 3D
 ####Target: 
-International, +16 ([PEGI](http://www.pegi.info/en/index)).
+International, +16 ([PEGI](http://www.pegi.info/en/index))
 ####Plataforms: 
 PC & MAC
 ####Controllers:
