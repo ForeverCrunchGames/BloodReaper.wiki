@@ -120,9 +120,10 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 ### Doors System
 - Logic:
   - If player touch the key, it plays a collectable sound, and it goes to the player inventory.
-  - If player is in front of the door with the right key, an animation emerge and the key opens the door. 
+  - If player is in front of the door with the right key, an animation emerge and the key opens the door with the corresponding sound.
+  - Glow effect from door and inventory key disappear, the door keeps open.  
 - Door Model:
-  - Only 1 mesh
+  - 2 meshes, door and glow effect.
   - Measurements ( - , 4m, 4.5m)
   - Max. 1000 triangles. (less better)
   - Style: 
@@ -133,12 +134,13 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
     - 2 doors style gate
     - Good fit with environment tiling system
     - It can be oriented in 2 directions
-  - Open animation with good cartoon easing, key included in animation. 
+  - Open animation with good cartoon easing. 
   - Light effect emerging from the locker (effect with mesh and animated white texture, to change the color in unity)
   - Textures:
     - 512 x 512
     - Diffuse map
     - Normal map
+    - Do 3 sprite icons for inventory (measurement not defined yet)
     - Metallic or Specular
     - Emissive in white (to change the color in unity)
 
@@ -149,6 +151,21 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   - Texture same of the door, in the same uv's to.
  
 ### Platforms
+#### Normal
+- Logic: Simple platform with a predefined path. + Bounce effect on jump in.
+- Measurements: 2 models, (2, 1, 1) and (4, 1, 1). 
+- Tris: Small 500, big 1000.
+- Style: Only base model, like the tile system.
+- Prefab: 3 variants of each one with different props (crystals, rocks, plants...).
+- Texture: 512 x 512 all platforms (include falling) in the same UV (diffuse, normal, spec), 3 variant textures for each island. 
+
+#### Falling
+- Logic: Like normal but if the player stays in, the platform will fall exponentially, if player jumps off, the platform will return to it's origin. +Bounce effect on jump in.  
+- Measurements: 2 models, (2, 1, 1) and (4, 1, 1). 
+- Tris: Small 500, big 1000.
+- Style: Only base model but cracked and old, like the tile system.
+- Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
+- Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each island.
 
 ***
 
