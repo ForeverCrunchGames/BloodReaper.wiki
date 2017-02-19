@@ -150,7 +150,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - When socre increases, it makes a sound and the number of the amount is added to the actual score increasing the number.
  
 #### Item inventory
-- Inventory is on the bottom right side of the screen, when ever you get a key or any other item, it goes there.
+- Inventory is under the time/score sprites, when ever you get a key or any other item, it goes there.
 - The icons will be represented as a 2D sprite, and it will have a bouncing animation (very disimulated).
 
 ![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
