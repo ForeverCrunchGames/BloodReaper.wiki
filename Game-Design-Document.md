@@ -1,4 +1,4 @@
-**#Indice**
+#Indice
 
 * [Introduction.](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#indice)
 * Menus / Flow. 
@@ -20,9 +20,16 @@
 
 ##Introduction
 
-Juego 2.5D, hack & slash y de plataformas, rápido, sangriento, frenético y con mucha acción. Pensado para ser lanzado en PC y MAC, y su target es el publico de +16 años por la burtalidad y la sangre del juego.
+###Gameplay
 
-Transcurrido en un fantástico y extraño mundo de islas flotantes donde nuestras leyes de la física no tienen cabida. Eres un mercenario en una misión que determinará el futuro de tu mundo tendrás que hacerte con la espada “Blood Reaper”, que te hará renunciar a tu humanidad y te obligará a alimentarla, matando con rapidez y brutalidad a todo tipo de seres, de lo contrario se alimentará de tu propia sangre hasta causarte la muerte.
+Your objective is to get to the end of the level before you loose all you **HP**, so you will have to move very quick through the stage, combining platform jumping and wall sliding. At the same time you will have to kill Pronaks (main enemies in the game), to absorbe their energy and gain life.
+
+Through the levels you will find Pronak Spawners that you must destroy to stop their generation so the checkpoint will be activated and you will have a place to rest and recover during the frentic gameplay.
+
+###Gameplay
+
+
+***
 
 #Menus / Flow
 
