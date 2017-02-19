@@ -17,7 +17,7 @@
     * Stones of knowledge
  * Level Mechanics
     * Door system
-    * Platforms
+    * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document/_edit#platforms)
     * Destructible Props
 
  * Modes
