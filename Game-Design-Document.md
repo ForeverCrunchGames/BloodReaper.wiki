@@ -114,7 +114,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 
 ###Screens flow
-
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/SreenFlow.png)
 ***
 #Game Elements
 ## User Interface
