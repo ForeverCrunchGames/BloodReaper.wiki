@@ -2,8 +2,8 @@
 
 * [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
 
-* Menus / Flow
- 
+* [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document##Menus/Flow)
+  
 * Mechanics
  * Cameras
  * Controls
@@ -115,6 +115,16 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ###Screens flow
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/SreenFlow.png)
+
+###Screens main buttons
+- Exit Game Button.
+- Back Button.
+- Main Selection Buttons.
+- Options and selection buttons.
+  - Slider: bar that you can regulate to change the different volumes and brightness.
+  - Graphics buttons: 3 types of graphic selections placed in secuence that when you selec them, the one that's been selected changes to a brighter color.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 ***
 #Game Elements
 ## User Interface
