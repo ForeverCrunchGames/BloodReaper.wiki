@@ -235,7 +235,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 After the great cataclysm, the land crashed and began to levitate. Centuries passed, and humans began to adapt to the new 
 world. But one day, something came from the deep of the planet, something emerged, a enemy capable to destroy everything in it's path, hunger for **Levita**, the stone that came from the skies and makes the land levitate. From that stone, the creature was giving born to many monsters that he was emitting from inside and spreading around, killing everythinbg in their path...
 
-Humanity, scattered around the planet wasn't able to face such a manace so they made a deal with the last dragon alive ,**Avrae** , whom survived the war for the control of the skies against humans many years ago, agreed to fight aganist that monster, because even him, the grat Avrae was in danger.
+Humanity, scattered around the planet wasn't able to face such a manace so they made a deal with the last dragon alive,  **Avrae** , whom survived the war for the control of the skies against humans many years ago, agreed to fight aganist that monster, because even him, the grat Avrae was in danger.
 
 The dragon, fought the abomination for many days but with his power and his blood magic, he finally anihilated it...
 
