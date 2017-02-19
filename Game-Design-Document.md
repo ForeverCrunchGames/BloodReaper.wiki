@@ -1,4 +1,6 @@
 #Indice
+***
+
 * [Introduction.](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#indice)
 * Menus / Flow. 
 * Mecánicas.
