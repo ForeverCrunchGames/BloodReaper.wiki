@@ -20,6 +20,21 @@
 
 #Introduction
 
+>###Type: 
+Plataformer, Hack & Slash
+###View: 
+2.5D
+###Adjectives: 
+Bloody, Fast, Deep Lore
+###Aesthetic:
+Cartoon 3D
+###Target: 
+International, +16 ([PEGI](http://www.pegi.info/en/index)).
+###Plataforms: 
+PC & MAC
+###Controllers:
+Keyboard, xbox, xbox1, ps3, ps4
+
 ##Gameplay
 
 Your objective is to get to the end of the level before you loose all you **HP**, so you will have to move very quick through the stage, combining platform jumping and wall sliding. At the same time you will have to kill Pronaks (main enemies in the game), to absorbe their energy and gain life.
@@ -49,8 +64,6 @@ I the manace ever returned, humanity would be prepared...
 ***
 
 #Menus / Flow
-
-
 
 
 
