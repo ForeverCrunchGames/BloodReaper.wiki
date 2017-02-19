@@ -75,7 +75,7 @@ Through the levels you will find Pronak Spawners that you must destroy to stop t
 ##Synopsis
 **(Aleix: Això serie més un proleg, s'haurie d'explicar mes breument la missio de Lidric dins el joc i la relacio amb Blood Reaper, aleshores en un apartat apart de only historia ficar-hi tot aixo)**
 
-
+Lidric, the bes bounty hunter in the region gets involved in an adventure plenty of dangers. He must find the old sword made from the bones and energy of Avrae, the las dragon, to finish the menace of the _Pronak_ once again 
 
 * [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
