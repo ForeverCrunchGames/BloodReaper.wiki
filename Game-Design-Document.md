@@ -191,7 +191,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - The icon will have a small pop-up when the attack is used.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-## User Interface
+
 ## Level Mechanics
 ### Doors System
 - Logic:
