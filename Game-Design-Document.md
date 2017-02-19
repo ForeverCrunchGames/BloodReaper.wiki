@@ -1,5 +1,3 @@
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Avrae%20vs%20Infernath.jpg)**(img portada)**
-
 #Index
 
 * [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
