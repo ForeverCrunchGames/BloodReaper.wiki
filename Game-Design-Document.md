@@ -59,9 +59,7 @@ Low
 * Xbox 360 
 * Xbox1 
 * Ps3 
-* Ps4
-####Launch:
-Med. 2017
+* Ps4 ####Launch: Med. 2017
 
 ##Gameplay
 
