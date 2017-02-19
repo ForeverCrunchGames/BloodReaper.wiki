@@ -1,17 +1,38 @@
+**(img portada)**
+
 #Index
 
-* [Introduction.](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
-* Menus / Flow. 
-* Mecánicas.
- * Cámaras.
- * Controles.
-* Elementos del juego.
- * Enemigos y otros personajes.
- * Items.
- * Modos.
-* Niveles. 
-* Historia. 
-* Descripción del mundo.
+* [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
+
+* Menus / Flow
+ 
+* Mechanics
+ * Cameras
+ * Controls
+
+* Game Elements
+ * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
+ * Enemies
+ * Hazards
+ * Items
+    * Keys
+    * Stones of knowledge
+ * Level Mechanics
+    * Door system
+    * Platforms
+    * Destructible Props
+
+ * Modes
+
+* Levels
+ * Props
+   * Common
+   * Level Tutorial
+   * Island 1
+   * Island 2
+   * Island 3
+* History 
+* World description
 * Extra:
  * Storyboard.
  * Análisis de negocio.
@@ -37,6 +58,8 @@ PC & MAC
 Low
 ####Controllers:
 Keyboard, xbox, xbox1, ps3, ps4
+####Launch:
+Med. 2017
 
 ##Gameplay
 
@@ -45,6 +68,7 @@ Your objective is to get to the end of the level before you loose all you **HP**
 Through the levels you will find Pronak Spawners that you must destroy to stop their generation so the checkpoint will be activated and you will have a place to rest and recover HP during the frentic gameplay.
 
 ##Synopsis
+**(Aleix: Això serie més un proleg, s'haurie d'explicar mes breument la missio de Lidric dins el joc i la relacio amb Blood Reaper, aleshores en un apartat apart de only historia ficar-hi tot aixo)**
 
 After the great cataclysm, the land crashed and began to levitate. Centuries passed, and humans began to adapt to the new 
 world. But one day, something came from the deep of the planet, something emerged, a enemy capable to destroy everything in it's path, hunger for **Levita**, the stone that came from the skies and makes the land levitate. From that stone, the creature was giving born to many monsters that he was emitting from inside and spreading around, killing everythinbg in their path...
@@ -66,4 +90,51 @@ I the manace ever returned, humanity would be prepared...
 
 ***
 
+# User Interface
+
+*image mocap with all uis*
+
+##Gameplay
+*image*
+### Life Bar
+- Sprite 2D, non-diegetic.
+- Life bar sprite animation where a blood is pumping from hand to sword accompanied with a bump sound. 
+- Red bar drains normally over time from right to left.
+- If less life more life bar shakes, more speed have the pumping animation and sound, more desaturated game looks and red borders appear to the screen.
+- When player is hit a blood spark arises from bar (sprite effect) and bar shakes a short period of time, a secondary and more dark red life bar stays on background on the anterior life state and drains progressive to the main red life bar.
+- If more life, more the player sword glows and emit particles. 
+
+### Time & Score
+- Sprite 2D, non-diegetic.
+- Time contained on a sphere.
+- If time overpass sphere limits over time, less font size.
+- Blood sprite under score
+- Score with big size and stylized font.
+- New score pops up with an easing animation on the right of the score, in a certain time pops out, and this number sums progressively to the total score.
+- Sound when score popup and score summing.
+ 
+### Item inventory
+- Inventory system that adds new elements to the right and if element go out, all elements go to the left.
+- The icons are an sprite 2D in representation on the 3D model.
+
+
+Barra de vida: Barra en la cual se indica la vida del jugador que se va restando a medida que pasa el tiempo. Tiene forma de espada.
+
+Tiempo: elemento circular con un contador de tiempo en el centro de segundos y minutos
+
+Score: Puntuación incremental mostrada como un número.
+
+Coleccionable: Cuando consigas el coleccionable del nivel al lado del score saldrá un indicador.
+
+Ataques: Todos tienen un cooldown para poder ser utilizados otra vez.
+
+Básico: Ataque más básico y con menos potencia de todos pero a la vez el más rápido.
+
+Fuerte: Ataque con un cooldown más lento, tarda más en recargarse. Estéticamente igual que el resto.
+
+Protección: Tiene una duración limitada y cuándo se acaba necesitas esperar un tiempo a que se recargue (parecido a cuando se sobrecalienta un arma en cualquier shooter).
+
+* [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
+***
 
