@@ -77,6 +77,40 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
+#Menus/Flow
+
+## Navigation Controls
+
+* Xbox One/360 
+  * A to select
+  * B to go to previos screen.
+  * Joystick and arrows to move through the buttons
+* PS4/3
+  * X to select
+  * O to go to previos screen.
+  * Joystick and arrows to move through the buttons
+* KeyBoard
+  * Enter to select
+  * Bakwards to go to previos screen.
+  * Joystick and arrows to move through the buttons
+
+##Screens
+
+###Screen 01
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_03.png)
+
+###Screen 01
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_02.png)
+
+###Screen 01
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png)
+
+###Screens flow
+
+***
 #Game Elements
 ## User Interface
 
@@ -116,12 +150,12 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 ## Level Mechanics
 ### Doors System
 - Logic:
-  - If player touch the key, it plays a collectable sound, and it goes to the player inventory.
-  - If player is in front of the door with the right key, an animation emerge and the key opens the door with the corresponding sound.
-  - Glow effect from door and inventory key disappear, the door keeps open.  
-- Door Model:
-  - 2 meshes, door and glow effect.
-  - Measurements ( - , 4m, 4.5m)
+  - If player gets one of the keys, it plays a sound, and it goes to the inventory UI.
+  - If the player is in front of the door with the right key, the door opens making an animation with a sound, aswell as a glow effect comming from door and the key disappears from inventory.
+
+- Door 3D Model:
+  - 2 meshes in simmetry.
+  - Size ( - , 4m, 4.5m)
   - Max. 1000 triangles. (less better)
   - Style: 
     - Metal bars 
@@ -129,47 +163,47 @@ The screen will be more grey as the player gets hurt and the borders of the scre
     - Avoid gothic/victorian
     - 2 columns at the borders
     - 2 doors style gate
-    - Good fit with environment tiling system
-    - It can be oriented in 2 directions
-  - Open animation with good cartoon easing. 
+    - Good fitting with the environment.
+    - Can be placed facing right or left aswell.
+  - Open animation with a cartoon style easing. 
   - Light effect emerging from the locker (effect with mesh and animated white texture, to change the color in unity)
   - Textures:
     - 512 x 512
     - Diffuse map
     - Normal map
-    - Do 3 sprite icons for inventory (measurement not defined yet)
+    - Do 3 sprite icons for inventory (mesures not defined yet)
     - Metallic or Specular
     - Emissive in white (to change the color in unity)
 
 - Key Model:
   - 1 mesh
-  - Style: With a element you can see the color of door that key opens, no common key style, can place inside locker
+  - Style: each one with a diferent color (3 types).
   - Max. 300 tris
-  - Texture same of the door, in the same uv's to.
+  - Textures: same materials and UV set as the door.
  
 ### Platforms
-#### Normal
-- Logic: Simple platform with a predefined path. + Bounce effect on jump in.
-- Measurements: 2 models, (2, 1, 1) and (4, 1, 1). 
+#### Standard Platforms
+- Logic: Simple platform with a predefined path. + Bounce effect when jumping on it (gravity effect).
+- Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
 - Tris: Small 500, big 1000.
-- Style: Only base model, like the tile system.
+- Style: Looklike tile system.
 - Prefab: 3 variants of each one with different props (crystals, rocks, plants...).
-- Texture: 512 x 512 all platforms (include falling) in the same UV (diffuse, normal, spec), 3 variant textures for each island. 
+- Texture: 512 x 512 all platforms (include falling) in the same UV (diffuse, normal, spec), 3 variant textures for each level. 
 
-#### Falling
+#### Falling platforms
 - Logic: Like normal but if the player stays in, the platform will fall exponentially, if player jumps off, the platform will return to it's origin. +Bounce effect on jump in.  
-- Measurements: 2 models, (2, 1, 1) and (4, 1, 1). 
+- Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
 - Tris: Small 500, big 1000.
-- Style: Only base model but cracked and old, like the tile system.
+- Style: Similar to the previous ones but withe less crystals and less glowing aswell as a little bit decomposed, making them llok inestable.
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
-- Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each island.
+- Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
 
 ***
 
 #Levels
  ## Props
    ### Common
-- Christals (3 types)
+- Chrystals (3 types)
 - Plants (5 types)
 - Rocks (3 types for little, mid and large)
 - Blocking rock
