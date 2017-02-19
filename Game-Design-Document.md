@@ -92,9 +92,9 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   * O to go to previos screen.
   * Joystick and arrows to move through the buttons
 * KeyBoard
-  * Enter to select
-  * Bakwards to go to previos screen.
-  * Joystick and arrows to move through the buttons
+  * ENTERE/SPACE to select
+  * BACKWARDS/ESCAPE to go to previos screen.
+  * W/A/S/D and arrows to move through the buttons
 
 ##Screens
 
