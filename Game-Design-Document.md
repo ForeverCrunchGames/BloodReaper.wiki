@@ -108,6 +108,11 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 ***
+#Game Elements
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+***
+
 #Menus and flow
 
 ## Navigation Controls
