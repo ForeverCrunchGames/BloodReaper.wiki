@@ -91,12 +91,22 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   - Blocking: you can block during a period of 2 seconds while you are pressing the blocking button. When the hability ends, it will have a brieve cooldown so you can use it again.
 - Dynamics:
   - Jump attack: attack while jumping. To attack certain points out of your reach. 
-  - Jump wall to wall: 
+  - Jump wall to wall: you can jump from wall to wall while you are sliding on it to get to higher places of the level (or lower).
  
 
 ## Controls
+
+**The player will be able to change the configuration of the controls in the main menu, but those ones are the main that will come the first time you open the game.**
+
+###Xbox ONE/360 controls
+
+###PS4/PS3
+
+###Keyboard
+
 ## Cameras
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 ***
 #Menus and flow
 
