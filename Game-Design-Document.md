@@ -17,7 +17,7 @@
 
 ***
 
-#Introduction
+##Introduction
 
 Juego 2.5D, hack & slash y de plataformas, rápido, sangriento, frenético y con mucha acción. Pensado para ser lanzado en PC y MAC, y su target es el publico de +16 años por la burtalidad y la sangre del juego.
 
