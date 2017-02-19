@@ -83,36 +83,33 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 ###Gameplay
 ![Gameplay UI](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
 ![Life Bar](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_01.png)
-#### Life Bar
-- Sprite 2D, non-diegetic.
+### Life Bar
+- Sprite 2D, non-diegetic type.
 - Life bar sprite animation where a blood is pumping from hand to sword accompanied with a bump sound. 
-- Red bar drains normally over time from right to left.
-- If less life more life bar shakes, more speed have the pumping animation and sound, more desaturated game looks and red borders appear to the screen.
-- When player is hit a blood spark arises from bar (sprite effect) and bar shakes a short period of time, a secondary and more dark red life bar stays on background on the anterior life state and drains progressive to the main red life bar.
-- If more life, more the player sword glows and emit particles. 
+- Red bar decreases over time from right to left.
+- When life is lower it will shake so the player will notice that he needs to heal aswell as more sounds and animation.
+The screen will be more grey as the player gets hurt and the borders of the screen will get more red aswell.
+- When the player gets hit, a blood spark arises from the life bar (sprite effect) and shakes for short period of time.
+- The sword of the player is connected to the amount of life that he has, as more life more the sword glows.. 
 
 #### Time & Score
 - Sprite 2D, non-diegetic.
 - Time contained on a sphere.
-- If time overpass sphere limits over time, less font size.
-- Blood sprite under score
-- Score with big size and stylized font.
-- New score pops up with an easing animation on the right of the score, in a certain time pops out, and this number sums progressively to the total score.
-- Sound when score popup and score summing.
+- If time overpass sphere size limits, the font sieze will decrease.
+- Blood sprite under score. 
+- Score will be with a custom and big size font.
+- When socre increases, it makes a sound and the number of the amount is added to the actual score increasing the number.
  
 #### Item inventory
-- Inventory system that adds new elements to the right and if element go out, all elements go to the left.
-- The icons are an sprite 2D in representation of the 3D model.
+- Inventory is on the bottom right side of the screen, when ever you get a key or any other item, it goes there.
+- The icons will be represented as a 2D sprite, and it will have a bouncing animation (very disimulated).
 
 ![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
 #### Attack icons
-- 3 icons of every skill, represented in a diamond form button.
-- Every attack has a cooldown and a visual effect to represent it, like a progressive fill of the button. And a pop effect and light to represent that is available again.
-- If player don't have the attack yet, the icon will have a mid opacity and a bit darkest.
-- When a attack is pressed, the icon will pop-up a bit.
-- If attack pressed while cooldown, a fail sound plays.
-- *Protection* skill button have a different functionality because it works while is pressed down, it have a countdown and the cooldown.
-
+- 3 icons that represent every attack hability of the player, with a diamond like shape.
+- They will be place in the mid-bottom of the screen.
+- Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
+- The icon will have a small pop-up when the attack is used.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
