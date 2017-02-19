@@ -1,4 +1,4 @@
-**(img portada)**
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Avrae%20vs%20Infernath.jpg)**(img portada)**
 
 #Index
 
@@ -134,6 +134,8 @@ world. But one day, something came from the deep of the planet, something emerge
 Humanity, scattered around the planet wasn't able to face such a manace so they made a deal with the last dragon alive ,**Avrae** , whom survived the war for the control of the skies against humans many years ago, agreed to fight aganist that monster, because even him, the grat Avrae was in danger.
 
 The dragon, fought the abomination for many days but with his power and his blood magic, he finally anihilated it...
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Avrae%20vs%20Infernath.jpg)
 
 Humans, after seeing the great power of the dragon, began to fear him, and with fear comes confusion...
 So they took the decision, taking advantage of the fact that he was very weak after the fight, to kill him.
