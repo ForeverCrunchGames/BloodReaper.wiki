@@ -74,17 +74,16 @@ Through the levels you will find Pronak Spawners that you must destroy to stop t
 
 Lidric, the best bounty hunter in the region gets involved in an adventure plenty of dangers. He must find the old sword made from the bones and energy of Avrae, the last dragon, to finish the menace of the _Pronak_ once again 
 
-* [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
+#Game Elements
+## User Interface
 
-# User Interface
-
-*image mocap with all uis*
-
-##Gameplay
-*image*
-### Life Bar
+###Gameplay
+![Gameplay UI](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
+![Life Bar](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_01.png)
+#### Life Bar
 - Sprite 2D, non-diegetic.
 - Life bar sprite animation where a blood is pumping from hand to sword accompanied with a bump sound. 
 - Red bar drains normally over time from right to left.
@@ -92,7 +91,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 - When player is hit a blood spark arises from bar (sprite effect) and bar shakes a short period of time, a secondary and more dark red life bar stays on background on the anterior life state and drains progressive to the main red life bar.
 - If more life, more the player sword glows and emit particles. 
 
-### Time & Score
+#### Time & Score
 - Sprite 2D, non-diegetic.
 - Time contained on a sphere.
 - If time overpass sphere limits over time, less font size.
@@ -101,26 +100,70 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 - New score pops up with an easing animation on the right of the score, in a certain time pops out, and this number sums progressively to the total score.
 - Sound when score popup and score summing.
  
-### Item inventory
+#### Item inventory
 - Inventory system that adds new elements to the right and if element go out, all elements go to the left.
 - The icons are an sprite 2D in representation of the 3D model.
 
-### Attacks icons
-- 3 icons of every attack representation in a diamond form button.
-- Every attack has a cooldown that is seen in the icon like a clock transition.
+![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
+#### Attack icons
+- 3 icons of every skill, represented in a diamond form button.
+- Every attack has a cooldown and a visual effect to represent it, like a progressive fill of the button. And a pop effect and light to represent that is available again.
 - If player don't have the attack yet, the icon will have a mid opacity and a bit darkest.
 - When a attack is pressed, the icon will pop-up a bit.
 - If attack pressed while cooldown, a fail sound plays.
+- *Protection* skill button have a different functionality because it works while is pressed down, it have a countdown and the cooldown.
 
-Ataques: Todos tienen un cooldown para poder ser utilizados otra vez.
 
-Básico: Ataque más básico y con menos potencia de todos pero a la vez el más rápido.
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-Fuerte: Ataque con un cooldown más lento, tarda más en recargarse. Estéticamente igual que el resto.
+## Level Mechanics
+### Doors System
+- Logic:
+  - If player touch the key, it plays a collectable sound, and it goes to the player inventory.
+  - If player is in front of the door with the right key, an animation emerge and the key opens the door. 
+- Door Model:
+  - Only 1 mesh
+  - Measurements ( - , 4m, 4.5m)
+  - Max. 1000 triangles. (less better)
+  - Style: 
+    - Metal bars 
+    - Big locker
+    - Avoid gothic/victorian
+    - 2 columns at the borders
+    - 2 doors style gate
+    - Good fit with environment tiling system
+    - It can be oriented in 2 directions
+  - Open animation with good cartoon easing, key included in animation. 
+  - Light effect emerging from the locker (effect with mesh and animated white texture, to change the color in unity)
+  - Textures:
+    - 512 x 512
+    - Diffuse map
+    - Normal map
+    - Metallic or Specular
+    - Emissive in white (to change the color in unity)
 
-Protección: Tiene una duración limitada y cuándo se acaba necesitas esperar un tiempo a que se recargue (parecido a cuando se sobrecalienta un arma en cualquier shooter).
+- Key Model:
+  - 1 mesh
+  - Style: With a element you can see the color of door that key opens, no common key style, can place inside locker
+  - Max. 300 tris
+  - Texture same of the door, in the same uv's to.
+ 
+### Platforms
 
-* [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+***
+
+#Levels
+ ## Props
+   ### Common
+- Christals (3 types)
+- Plants (5 types)
+- Rocks (3 types for little, mid and large)
+- Blocking rock
+- Blocking tree log
+   ### Level Tutorial
+   ### Island 1
+   ### Island 2
+   ### Island 3
 
 ***
 
@@ -144,4 +187,4 @@ But, to honor him, the best human alquemists and conjurers created a sword with 
 
 I the manace ever returned, humanity would be prepared...
 
-* [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
