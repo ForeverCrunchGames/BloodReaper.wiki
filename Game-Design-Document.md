@@ -115,16 +115,14 @@ I the manace ever returned, humanity would be prepared...
  
 ### Item inventory
 - Inventory system that adds new elements to the right and if element go out, all elements go to the left.
-- The icons are an sprite 2D in representation on the 3D model.
+- The icons are an sprite 2D in representation of the 3D model.
 
-
-Barra de vida: Barra en la cual se indica la vida del jugador que se va restando a medida que pasa el tiempo. Tiene forma de espada.
-
-Tiempo: elemento circular con un contador de tiempo en el centro de segundos y minutos
-
-Score: Puntuación incremental mostrada como un número.
-
-Coleccionable: Cuando consigas el coleccionable del nivel al lado del score saldrá un indicador.
+### Attacks icons
+- 3 icons of every attack representation in a diamond form button.
+- Every attack has a cooldown that is seen in the icon like a clock transition.
+- If player don't have the attack yet, the icon will have a mid opacity and a bit darkest.
+- When a attack is pressed, the icon will pop-up a bit.
+- If attack pressed while cooldown, a fail sound plays.
 
 Ataques: Todos tienen un cooldown para poder ser utilizados otra vez.
 
@@ -137,4 +135,3 @@ Protección: Tiene una duración limitada y cuándo se acaba necesitas esperar u
 * [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
-
