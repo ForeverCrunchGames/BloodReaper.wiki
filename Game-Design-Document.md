@@ -39,6 +39,8 @@
 
 #Introduction
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Cover_01.jpg)
+
 ##Overview
 >####Type: 
 Plataformer, Hack & Slash
@@ -104,18 +106,19 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_02.png)
 
+###Options Screen
+
 ###Level Selection Screen
  
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png) 
 
-###Options Screen
 
 ###Screens flow
 
 ***
 #Game Elements
 ## User Interface
-
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
 ###Gameplay
 ![Gameplay UI](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
 ![Life Bar](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_01.png)
