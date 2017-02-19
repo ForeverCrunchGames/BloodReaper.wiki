@@ -1,4 +1,4 @@
-#Indice
+#Index
 
 * [Introduction.](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
 * Menus / Flow. 
@@ -20,19 +20,20 @@
 
 #Introduction
 
->###Type: 
+##Overview
+>####Type: 
 Plataformer, Hack & Slash
-###View: 
+####View: 
 2.5D
-###Adjectives: 
+####Adjectives: 
 Bloody, Fast, Deep Lore
-###Aesthetic:
+####Aesthetic:
 Cartoon 3D
-###Target: 
+####Target: 
 International, +16 ([PEGI](http://www.pegi.info/en/index)).
-###Plataforms: 
+####Plataforms: 
 PC & MAC
-###Controllers:
+####Controllers:
 Keyboard, xbox, xbox1, ps3, ps4
 
 ##Gameplay
@@ -59,11 +60,9 @@ But, to honor him, the best human alquemists and conjurers created a sword with 
 
 I the manace ever returned, humanity would be prepared...
 
-* [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#indice)
+* [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
-
-#Menus / Flow
 
 
 
