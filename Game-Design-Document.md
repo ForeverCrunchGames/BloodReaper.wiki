@@ -18,15 +18,15 @@
 
 ***
 
-##Introduction
+#Introduction
 
-###Gameplay
+##Gameplay
 
 Your objective is to get to the end of the level before you loose all you **HP**, so you will have to move very quick through the stage, combining platform jumping and wall sliding. At the same time you will have to kill Pronaks (main enemies in the game), to absorbe their energy and gain life.
 
 Through the levels you will find Pronak Spawners that you must destroy to stop their generation so the checkpoint will be activated and you will have a place to rest and recover during the frentic gameplay.
 
-###Sinopsis
+##Sinopsis
 
 After the great cataclysm, the land crashed and began to levitate. Centuries passed, and humans began to adapt to the new 
 world. But one day, something came from the deep of the planet, something emerged, a enemy capable to destroy everything in it's path, hunger for _Levita_, the stone that came from the skies and makes the land levitate. From that stone, the creature was giving born to many monsters that he was emitting from inside and spreading around, killing everythinbg in their path...
