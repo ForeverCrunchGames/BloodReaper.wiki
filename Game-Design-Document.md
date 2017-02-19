@@ -60,7 +60,8 @@ Low
 * Xbox1 
 * Ps3 
 * Ps4
-####Launch: 
+
+>####Launch: 
 Med. 2017
 
 ##Gameplay
