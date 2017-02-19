@@ -57,11 +57,11 @@ PC & MAC
 ####Computer graphic requirements:
 Low
 ####Controllers:
- *Keyboard 
- *Xbox 360 
- *Xbox1 
- *Ps3 
- *Ps4
+* Keyboard 
+* Xbox 360 
+* Xbox1 
+* Ps3 
+* Ps4
 ####Launch:
 Med. 2017
 
