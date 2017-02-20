@@ -220,7 +220,9 @@ This enemy can hit and open walls that will open hidden locations, so the player
 - **Stones of Knowladge:** thoose stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
 When you get all 3 you will unlock a pice of the lore in the form of an ancient rune. In it it will be a text and an image in representation of that piece of history.
+
 ## Level Mechanics
+
 ### Doors System
 - Logic:
   - If player gets one of the keys, it plays a sound, and it goes to the inventory UI.
