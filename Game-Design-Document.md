@@ -394,6 +394,6 @@ So players and enemies will have Red and Black as primary/sceondary colors, as w
 
 ##References
 
-One of our main references is League of Legends in terms of _graphics_, also Journey and the Assassin's Creed Chronicles trilogy
+One of our main references is League of Legends in terms of _graphics_, also Journey and the Assassin's Creed Chronicles trilogy.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
