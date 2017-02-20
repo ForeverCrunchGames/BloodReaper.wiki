@@ -18,7 +18,7 @@
  * [Level Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
     * [Doors System](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#doors-system)
     * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
-    * Destructible Props
+    * [Destructible Props] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#destructible-props)
 
  * Modes
 
@@ -224,7 +224,7 @@ This enemy can hit and open walls that will open hidden locations, so the player
 
 ###Keys
 There are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
-###Stones of Knowladge
+###Stones of Knowledge
 Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
 When you get all 3 you will unlock a pice of the lore in the form of an ancient rune. In it it will be a text and an image in representation of that piece of history.
@@ -296,7 +296,7 @@ Those walls will be placed normally near a charged enemies. Behind these walls i
 
 Will be in a vertical position blocking the path so the player will need to destroy them to keep moving.
 
-####Fake walls
+
 
 ***
 
