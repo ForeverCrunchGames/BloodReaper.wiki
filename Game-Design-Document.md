@@ -398,4 +398,6 @@ So players and enemies will have Red and Black as primary/sceondary colors, as w
 
 One of our main references is League of Legends in terms of _graphics_, also Journey and the Assassin's Creed Chronicles trilogy.
 
+We got inspired in the world of warcraft in terms of optimization as well as the heroes of the storm RPG/Runic esthetic.
+
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
