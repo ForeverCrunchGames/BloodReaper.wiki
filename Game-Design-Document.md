@@ -4,7 +4,7 @@
 
 * [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
   
-* Mechanics
+* [Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#mecahnics)
  * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
  * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
 
@@ -100,9 +100,15 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ###Xbox ONE/360 controls
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xbox.png)
+
 ###PS4/PS3
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/ps4.png)
+
 ###Keyboard
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/keyboard.png)
 
 ## Cameras
 
