@@ -298,6 +298,10 @@ Will be in a vertical position blocking the path so the player will need to dest
 
 ##Modes
 
+###Campaign Mode
+
+###Arcade Mode
+
 
 ***
 
@@ -306,7 +310,7 @@ Will be in a vertical position blocking the path so the player will need to dest
    ### Common
 - Chrystals (3 types)
 - Plants (5 types)
-- Rocks (3 types for little, mid and large)
+- Rocks (4 types for little, mid and large)
 - Blocking rock
 - Blocking tree log
    ### Level Tutorial
