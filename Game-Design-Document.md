@@ -199,12 +199,14 @@ It's slower that the player so he can run them out if he doesn't wants to fight 
   - Life: 1 hit
   - Speed: 0.75 player's.
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Melee%20AI%20Logic%20v1.png)
+
 - **Melee Charged:** bigger, tougher and impossible to kill from the front. It charges the player once it gets on its range, so the player must avoid his attack. If the enemy misses it has a stunt time of 2 seconds and in that time the player mus hit him from the back to kill him, on its weak point. 
 This enemy can hit and open walls that will open hidden locations, so the player must observe where this enemy is facing and what does it has around.
   - Damage: 50 points.
   - Life: 1 hit
   - Speed: 1.25 player's.
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Charged%20AI%20Logic%20v1.png)
+
 - **Ranged:** it's static and it attacks the player by absorbing his life when it gets in its range. The player can destroy it when it gets near it, and can avoid being hurt by it by using the blocking ability.
   - Damage: 5 points per second.
   - Life: 1 hit
