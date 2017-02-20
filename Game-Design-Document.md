@@ -105,7 +105,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 ###Keyboard
 
 ## Cameras
-
+**_IMAGES_**
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 ***
 
@@ -153,7 +153,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 - Options and selection buttons.
   - Slider: bar that you can regulate to change the different volumes and brightness.
   - Graphics buttons: 3 types of graphic selections placed in secuence that when you selec them, the one that's been selected changes to a brighter color.
-
+**_IMAGES_**
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 ***
 #Game Elements
@@ -198,22 +198,24 @@ It's slower that the player so he can run them out if he doesn't wants to fight 
   - Damage: 20 points.
   - Life: 1 hit
   - Speed: 0.75 player's.
-
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Melee%20AI%20Logic%20v1.png)
 - Melee Charged: bigger, tougher and impossible to kill from the front. It charges the player once it gets on its range, so the player must avoid his attack. If the enemy misses it has a stunt time of 2 seconds and in that time the player mus hit him from the back to kill him, on its weak point. 
 This enemy can hit and open walls that will open hidden locations, so the player must observe where this enemy is facing and what does it has around.
   - Damage: 50 points.
   - Life: 1 hit
   - Speed: 1.25 player's.
-
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Charged%20AI%20Logic%20v1.png)
 - Ranged: it's static and it attacks the player by absorbing his life when it gets in its range. The player can destroy it when it gets near it, and can avoid being hurt by it by using the blocking ability.
   - Damage: 5 points per second.
   - Life: 1 hit
   - Speed: 1.25 player's.
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Ranged%20AI%20Logic%20v1.png)
 
 ## Hazards
-
 - Spikes: placed in some places so the player must avoid them, causes instant death.
 - Crushing Rocks: Rocks with a trajectory that will crush with the ground or other moving platforms or even other moving rocks aswell and crush, if the player gets in the trajectory of one of thoose rocks will get insta killed. The rocks can move in the **X** axis as the **Y** axis aswell.
+
+**_IMAGES_**
 
 ## Level Mechanics
 ### Doors System
@@ -242,13 +244,13 @@ This enemy can hit and open walls that will open hidden locations, so the player
     - Do 3 sprite icons for inventory (mesures not defined yet)
     - Metallic or Specular
     - Emissive in white (to change the color in unity)
-
+**_IMAGES_**
 - Key Model:
   - 1 mesh
   - Style: each one with a diferent color (3 types).
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
- 
+**_IMAGES_**
 ### Platforms
 #### Standard Platforms
 - Logic: Simple platform with a predefined path. + Bounce effect when jumping on it (gravity effect).
@@ -257,7 +259,7 @@ This enemy can hit and open walls that will open hidden locations, so the player
 - Style: Looklike tile system.
 - Prefab: 3 variants of each one with different props (crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include falling) in the same UV (diffuse, normal, spec), 3 variant textures for each level. 
-
+**_IMAGES_**
 #### Falling platforms
 - Logic: Like normal but if the player stays in, the platform will fall exponentially, if player jumps off, the platform will return to it's origin. +Bounce effect on jump in.  
 - Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
@@ -265,7 +267,7 @@ This enemy can hit and open walls that will open hidden locations, so the player
 - Style: Similar to the previous ones but withe less crystals and less glowing aswell as a little bit decomposed, making them llok inestable.
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
-
+**_IMAGES_**
 ***
 
 #Levels
