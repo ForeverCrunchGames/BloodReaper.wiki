@@ -358,6 +358,8 @@ But, to honor him, the best human alquemists and conjurers created a sword with 
 
 I the manace ever returned, humanity would be prepared...
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 #World description
 
 ##Introduction
