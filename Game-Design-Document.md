@@ -20,7 +20,7 @@
     * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
     * [Destructible Props] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#destructible-props)
 
- * Modes
+ * [Modes](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#modes)
 
 * Levels
  * Props
