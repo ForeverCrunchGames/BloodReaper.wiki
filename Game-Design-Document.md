@@ -233,6 +233,7 @@ This enemy can hit and open walls that will open hidden locations, so the player
 
 ###Keys
 There are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
+
 ###Stones of Knowledge
 Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
@@ -257,6 +258,7 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
     - 2 doors style gate
     - Good fitting with the environment.
     - Can be placed facing right or left aswell.
+
   - Open animation with a cartoon style easing. 
   - Light effect emerging from the locker (effect with mesh and animated white texture, to change the color in unity)
   - Textures:
@@ -283,6 +285,7 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
 - Texture: 512 x 512 all platforms (include falling) in the same UV (diffuse, normal, spec), 3 variant textures for each level. 
 
 #### Falling platforms
+
 - Logic: Like normal but if the player stays in, the platform will fall exponentially, if player jumps off, the platform will return to it's origin. +Bounce effect on jump in.  
 - Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
 - Tris: Small 500, big 1000.
@@ -295,12 +298,15 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
 There are two kind of destructible elements or props in the game
 
 ####Trunks
+
 The trunks will be placed and will serve as a tutorial element for the player. He will be able to destroy them to practice the abilities he learns.
 
 ####Doors/Destroyed house walls
+
 Will have a similar function like the trunks, they will serve as elements to be destroyed to practice abilities or simply to give some atmosphere to the game.
 
 ####Fake Walls
+
 Those walls will be placed normally near a charged enemies. Behind these walls it will be hidden keys, as well as hidden objects like [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge), and only the Charged enemy will be able to destroy these walls, so the player must be in back  facing the wall and wait for the creature to charge and then avoid it so the monster will destroy it and then the player will be able to go in it
 
 Will be in a vertical position blocking the path so the player will need to destroy them to keep moving.
@@ -321,6 +327,7 @@ If the player wants to get the 3 stars will have to make a high score, and get t
 ###Arcade Mode
 
 ####**King of the Hill** 
+
 Is a 1v1 gamemode where the player must hold a single checkpoint for a period of 1 minute.
 The time cumulative, so if the player is holding it, for example, for 12 seconds and then gets killed, he will have 12 seconds in his score. Also there will be some Melee Basic Enemies that will spawn randomly tu put a little bit of a challenge and to help the player that's not controling the spawn to gain a little bit of extra life.
 
@@ -333,8 +340,10 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 ***
 
 #Levels
+
  ## Props
    ### Common
+
 - Chrystals (3 types)
 - Plants (5 types)
 - Rocks (4 types for little, mid and large)
