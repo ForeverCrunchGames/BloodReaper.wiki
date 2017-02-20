@@ -123,10 +123,12 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   * A to select
   * B to go to previos screen.
   * Joystick and arrows to move through the buttons
+
 * PS4/3
   * X to select
   * O to go to previos screen.
   * Joystick and arrows to move through the buttons
+
 * KeyBoard
   * ENTERE/SPACE to select
   * BACKWARDS/ESCAPE to go to previos screen.
@@ -161,6 +163,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   - Graphics buttons: 3 types of graphic selections placed in secuence that when you selec them, the one that's been selected changes to a brighter color.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ***
 #Game Elements
 ## User Interface
