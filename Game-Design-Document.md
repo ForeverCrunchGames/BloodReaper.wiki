@@ -12,7 +12,7 @@
  * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
  * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
  * [Hazards] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
- * Items
+ * [Items] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#items)
     * Keys
     * Stones of knowledge
  * [Level Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
