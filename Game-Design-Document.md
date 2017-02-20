@@ -217,6 +217,7 @@ This enemy can hit and open walls that will open hidden locations, so the player
 ###Secondary enemmies.
 
 -Spikes: placed in some places so the player must avoid them, causes instant death.
+-
 
 ## Level Mechanics
 ### Doors System
