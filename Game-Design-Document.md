@@ -216,8 +216,11 @@ This enemy can hit and open walls that will open hidden locations, so the player
 - **Crushing Rocks:** Rocks with a trajectory that will crush with the ground or other moving platforms or even other moving rocks aswell and crush, if the player gets in the trajectory of one of thoose rocks will get insta killed. The rocks can move in the **X** axis as the **Y** axis aswell.
 
 ## Items
-- **Keys:** there are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
-- **Stones of Knowladge:** thoose stones are collectables that you can get in every level.
+
+###Keys
+There are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
+###Stones of Knowladge
+Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
 When you get all 3 you will unlock a pice of the lore in the form of an ancient rune. In it it will be a text and an image in representation of that piece of history.
 
@@ -255,7 +258,7 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
   - Style: each one with a diferent color (3 types).
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
-**_IMAGES_**
+
 ### Platforms
 #### Standard Platforms
 - Logic: Simple platform with a predefined path. + Bounce effect when jumping on it (gravity effect).
