@@ -362,14 +362,38 @@ I the manace ever returned, humanity would be prepared...
 
 ##Introduction
 
+The world is a mix of ancien runic mysticism mixed with a primitive steampunk world.
+
 ###Environment
+
+The environment is based on a rock land, and basic runic human infrastucture. The vegetation is not very abundant and green-yellowish tones.
+
+- Levels environment will have the same props and environment but with another color palette, and decreasing the amount of vegetation.
+  - Level 01: Will have, more architecture elements, and abandoned houses, as well as more vegetion.
+**_Color Palette Level 01_**
+
+ - Level 02: Will less architectures and those in the level will be all totally or partially destroyed, and less vegetation, and more crushed islands.
+**_Color Palette Level 02_**
+
+ - Level 03: Will have no houses or vegetation at all, only rocks and floating pieces of crushed island, making if feel more degradated.
+**_Color Palette Level 03_**
+
+
 
 ###Architecture
 
 ###Esthetics
 
+The sthetic of the game is based on a low poly, and plane color textures. But also we tried to avoid a very cartoonish style.
+
+The color contrast will be very important to make notice certain elements more than others.
+
+The main colors of the game are 
+
+So players and enemies will have Red and Black as primary/sceondary colors, as well as normal maps making them the only elements in the game with normals.
+
 ##References
 
-###Esthetic references
+One of our main references is League of Legends in terms of _graphics_, also Journey and the Assassin's Creed Chronicles trilogy
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
