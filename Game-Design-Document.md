@@ -4,14 +4,14 @@
 
 * [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
   
-* [Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#mechanics)
+* Mechanics
  * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
  * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
 
 * Game Elements
  * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
  * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
- * Hazards
+ * [Hazards] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
  * Items
     * Keys
     * Stones of knowledge
@@ -192,10 +192,6 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 ## Enemies
- 
-There are 3 main dynamic enemies with a programmed IA and other 2 enemies part of the environment.
-
-### Main enemies
 
 - Melee Basic: this enemy is small, fast and weak and easy to kill (with only one hit). It will follow the player and attack when it gets into his range.
 It's slower that the player so he can run them out if he doesn't wants to fight them 
@@ -214,10 +210,10 @@ This enemy can hit and open walls that will open hidden locations, so the player
   - Life: 1 hit
   - Speed: 1.25 player's.
 
-###Secondary enemmies.
+## Hazards
 
--Spikes: placed in some places so the player must avoid them, causes instant death.
--
+- Spikes: placed in some places so the player must avoid them, causes instant death.
+- Crushing Rocks: Rocks with a trajectory that will crush with the ground or other moving platforms or even other moving rocks aswell and crush, if the player gets in the trajectory of one of thoose rocks will get insta killed. The rocks can move in the **X** axis as the **Y** axis aswell.
 
 ## Level Mechanics
 ### Doors System
