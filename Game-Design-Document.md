@@ -30,7 +30,7 @@
    * Island 2
    * Island 3
 * [Lore and history](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#lore) 
-* World description
+* [World description](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#world-description) 
 * Extra:
  * Storyboard.
  * Análisis de negocio.
