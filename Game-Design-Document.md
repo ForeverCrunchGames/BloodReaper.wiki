@@ -22,7 +22,7 @@
 
  * [Modes](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#modes)
 
-* Levels
+* [Levels](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
  * Props
    * Common
    * Level Tutorial
@@ -300,8 +300,25 @@ Will be in a vertical position blocking the path so the player will need to dest
 
 ###Campaign Mode
 
+- **New game:** This is the option that the player will choose if he wants to play the game from the beginning. Will introduce the player with the first cinematic and then with the tutorial. The game will be saved automatically after completing the stage so the player can continue it whenever he wants. 
+If there is a game loaded and you choose the new game option you will delete the previous game that was being played.
+- **Continue Game:** Will load the game at the beginning of the stage where the player was before he left.
+- **Select LvL** This is an option for the player that only wants to play certain levels to get maximum punctuation, or to repeat stages to get better scores.
+
+_**NOTE:**_ When it comes to the punctuation and collectables, once the player gets it for the first time he doesn't loose it if he begins new game, that doesn't change the fact of the score.
+
+If the player wants to get the 3 stars will have to make a high score, and get the 3 collectables in the same game, even if he get it before (because it's a piece of lore, once you get it you don't necessary have to get it again, only if you want to beat the previous score).
+
 ###Arcade Mode
 
+####1 Player
+
+- Waves: in solo
+
+####2 Players
+
+- Waves: in coop
+- King of the Hill:
 
 ***
 
