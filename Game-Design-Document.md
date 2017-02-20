@@ -281,6 +281,23 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
 
+###Destructible props
+
+There are two kind of destructible elements or props in the game
+
+####Trunks
+The trunks will be placed and will serve as a tutorial element for the player. He will be able to destroy them to practice the abilities he learns.
+
+####Doors/Destroyed house walls
+Will have a similar function like the trunks, they will serve as elements to be destroyed to practice abilities or simply to give some atmosphere to the game.
+
+####Fake Walls
+Those walls will be placed normally near a charged enemies. Behind these walls it will be hidden keys, as well as hidden objects like [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge), and only the Charged enemy will be able to destroy these walls, so the player must be in back  facing the wall and wait for the creature to charge and then avoid it so the monster will destroy it and then the player will be able to go in it
+
+Will be in a vertical position blocking the path so the player will need to destroy them to keep moving.
+
+####Fake walls
+
 ***
 
 #Levels
