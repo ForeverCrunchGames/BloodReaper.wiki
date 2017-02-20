@@ -311,14 +311,15 @@ If the player wants to get the 3 stars will have to make a high score, and get t
 
 ###Arcade Mode
 
-####1 Player
+####**King of the Hill** 
+Is a 1v1 gamemode where the player must hold a single checkpoint for a period of 1 minute.
+The time cumulative, so if the player is holding it, for example, for 12 seconds and then gets killed, he will have 12 seconds in his score. Also there will be some Melee Basic Enemies that will spawn randomly tu put a little bit of a challenge and to help the player that's not controling the spawn to gain a little bit of extra life.
 
-- Waves: in solo
+- Rules 
+  - Players can't go out the stage, they have to move through it.
+  - When the player gets killed he will have to wait for 3 seconds to respawn again.
+  - To capture the spawn players must get in it and instantly will turn on the player's color (red or blue).
 
-####2 Players
-
-- Waves: in coop
-- King of the Hill:
 
 ***
 
