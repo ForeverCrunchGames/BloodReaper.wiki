@@ -8,7 +8,7 @@
  * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
  * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
 
-* Game Elements
+* `[Game Elements](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#game-elements)
  * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
  * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
  * [Hazards] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
