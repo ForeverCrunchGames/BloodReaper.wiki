@@ -10,7 +10,7 @@
 
 * Game Elements
  * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
- * Enemies
+ * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
  * Hazards
  * Items
     * Keys
@@ -191,6 +191,32 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - The icon will have a small pop-up when the attack is used.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+## Enemies
+ 
+There are 3 main dynamic enemies with a programmed IA and other 2 enemies part of the environment.
+
+### Main enemies
+
+- Melee Basic: this enemy is small, fast and weak and easy to kill (with only one hit). It will follow the player and attack when it gets into his range.
+It's slower that the player so he can run them out if he doesn't wants to fight them 
+  - Damage: 20 points.
+  - Life: 1 hit
+  - Speed: 0.75 player's.
+
+- Melee Charged: bigger, tougher and impossible to kill from the front. It charges the player once it gets on its range, so the player must avoid his attack. If the enemy misses it has a stunt time of 2 seconds and in that time the player mus hit him from the back to kill him, on its weak point. 
+This enemy can hit and open walls that will open hidden locations, so the player must observe where this enemy is facing and what does it has around.
+  - Damage: 50 points.
+  - Life: 1 hit
+  - Speed: 1.25 player's.
+
+- Ranged: it's static and it attacks the player by absorbing his life when it gets in its range. The player can destroy it when it gets near it, and can avoid being hurt by it by using the blocking ability.
+  - Damage: 5 points per second.
+  - Life: 1 hit
+  - Speed: 1.25 player's.
+
+###Secondary enemmies.
+
+-Spikes: placed in some places so the player must avoid them, causes instant death.
 
 ## Level Mechanics
 ### Doors System
