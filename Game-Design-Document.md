@@ -418,4 +418,11 @@ One of our main references is League of Legends in terms of _graphics_, also Jou
 
 We got inspired in the world of warcraft in terms of optimization as well as the heroes of the storm RPG/Runic esthetic.
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/lol.jpg)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/wow.jpg)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/assassins.jpg)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hots.jpg)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/journey.jpg)
+
+
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
