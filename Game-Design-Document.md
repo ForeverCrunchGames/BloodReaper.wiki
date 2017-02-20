@@ -296,6 +296,7 @@ Those walls will be placed normally near a charged enemies. Behind these walls i
 
 Will be in a vertical position blocking the path so the player will need to destroy them to keep moving.
 
+##Modes
 
 
 ***
