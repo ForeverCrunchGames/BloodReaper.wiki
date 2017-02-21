@@ -79,6 +79,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
+
 # Mechanics
 
 **List of mechanics and dynamics in the game**
@@ -247,7 +248,7 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
   - If the player is in front of the door with the right key, the door opens making an animation with a sound, aswell as a glow effect comming from door and the key disappears from inventory.
 
 - Door 3D Model:
-  - 2 meshes in simmetry.
+  - 3 meshes.
   - Size ( - , 4m, 4.5m)
   - Max. 1000 triangles. (less better)
   - Style: 
