@@ -1,12 +1,12 @@
 #Index
 
 * [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
-
-* [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
   
 * [Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#mechanics)
  * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
  * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
+
+* [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
 
 * [Game Elements](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#game-elements)
  * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
@@ -114,6 +114,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 ## Cameras
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ***
 
 #Menus and flow
@@ -166,6 +167,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
+
 #Game Elements
 ## User Interface
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
@@ -343,13 +345,12 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 #Levels
 
  ## Props
-   ### Common
-
-- Chrystals (3 types)
-- Plants (5 types)
-- Rocks (4 types for little, mid and large)
-- Blocking rock
-- Blocking tree log
+   ###Common
+     - Chrystals (3 types)
+     - Plants (5 types)
+     - Rocks (4 types for little, mid and large)
+     - Blocking rock
+     - Blocking tree log
    ### Level Tutorial
    ### Island 1
    ### Island 2
@@ -357,7 +358,7 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 
 ***
 
-##Lore
+#Lore
 
 After the great cataclysm, the land crashed and began to levitate. Centuries passed, and humans began to adapt to the new 
 world. But one day, something came from the deep of the planet, something emerged, a enemy capable to destroy everything in it's path, hunger for **Levita**, the stone that came from the skies and makes the land levitate. From that stone, the creature was giving born to many monsters that he was emitting from inside and spreading around, killing everythinbg in their path...
@@ -378,6 +379,8 @@ But, to honor him, the best human alquemists and conjurers created a sword with 
 I the manace ever returned, humanity would be prepared...
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
+***
 
 #World description
 
