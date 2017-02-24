@@ -386,9 +386,21 @@ It has more green tones and more vegetation, as well as houses that will be in t
 
 ###Stage 1.1
 
-  * **Beat Chart**
-  * **Stage Map**
-  * **Level Flow**
+  * ** ####Beat Chart**
+  * ** ####Stage Map**
+  * ** ####Level Flow**
+
+The first stage will begin with the first cinematic and will introduce the player to the basic movement mechanics like moving or jumping with boxes and trunks that obstaculizes the player and to some elements like the spawner that will have no use at all but to introduce the player to the environment (later on will understand the use of it).
+
+You will get the sword at the mid stage (with its animations and), and you will see your life decrease with the time, abut a little further you will see a spawner fountain without the spawner element, and then you will understad its use.
+
+Some hazards will be placed as well to make the level a little more challenging and basic platforms.
+
+**Elements and mechanics introduced:**
+
+
+
+
 
 Primera cinemática
 Moviment lateral
