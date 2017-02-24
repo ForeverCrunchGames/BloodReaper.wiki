@@ -108,8 +108,6 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/keyboard.png)
 
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-
 ## Cameras
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
@@ -153,6 +151,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 
 ###Screens flow
+
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/SreenFlow.png)
 
 ###Screens main buttons
@@ -209,8 +208,6 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - They will be place in the mid-bottom of the screen.
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
 - The icon will have a small pop-up when the attack is used.
-
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Enemies
 
@@ -290,8 +287,6 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
 
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-
 ### Platforms
 
 #### Common platforms design
@@ -317,8 +312,6 @@ We designed a modular system based in a 3D tiled environment, so all tiles can b
 - Style: Similar to the previous ones but withe less crystals and less glowing aswell as a little bit decomposed, making them llok inestable.
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
-
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ###Destructible props
 
@@ -353,8 +346,6 @@ _**NOTE:**_ When it comes to the punctuation and collectables, once the player g
 
 If the player wants to get the 3 stars will have to make a high score, and get the 3 collectables in the same game, even if he get it before (because it's a piece of lore, once you get it you don't necessary have to get it again, only if you want to beat the previous score).
 
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-
 ###Arcade Mode
 
 ####**King of the Hill** 
@@ -386,8 +377,6 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 - Try to die minimum times possible to get a (*).
 - Get more than the minimum score to get a (*).
 - Complete the level with less than the maximum time to get a (*).
-    
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Level 1
 
