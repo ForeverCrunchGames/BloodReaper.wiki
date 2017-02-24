@@ -346,7 +346,8 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 
 ####Primary objectives
 
-- Get to point A to point B.
+- Stages 1.1 - 3.2: Get to point A to point B.
+- Stage 3.3: Destroy all weak points and final weak point to complete the stage (destroy all boss weak points).
 
 ####Secondary objectives
 
