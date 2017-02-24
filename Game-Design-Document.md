@@ -491,6 +491,7 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 
 * Combination of previous elements.
 * He puts in practice the _shield_ hability with more ranged enemies.
+* Introduction to the bile/lava hazard (same use as spikes).
 
 
 ###Stage 3.2
@@ -502,10 +503,7 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 **Elements and mechanics introduced in stage:**
 
 * Combination of previous elements.
-Bilis/lava salto para evitar tot el nivel escapant de la lava
-Saltos proasos(pou/porta) abajo te matas con bilis
-Práctica de conjunto de ranged + otros para utilizar defensa
-Acabas el nivel 3.2 huyendo de la bilis entrando por obligacion en un pozo y cuando empiezas a subir ya no te deja bajar a medida que subes salen obstaculos en las paredes para hacerlo mas tenso una vez llega arriba para y te tienes que tirar por un pozo para a bajo
+* At the end of the stage, bile will increase its level and the player will have to keep moving constatnly to scape, jumping, and going up using the wall slide hability to get to the end and proceed to the boss stage.
 
 ###Stage 3.3
 
@@ -515,23 +513,13 @@ Acabas el nivel 3.2 huyendo de la bilis entrando por obligacion en un pozo y cua
 
 **Elements and mechanics introduced in stage:**
 
-* Combination of previous elements.
-3 corazones(puntos débiles) a matar para poder matar el último de ellos más grande
-Te salen todos los tipos de enemigos vistos antes para combinar mecánicas para poder superar la stage.
-
-El nivel tendrá un diseño laberíntico donde al principio verás los 3 objetivos pero desde el inicio no puedas acceder a ellos.
-
-A la vista, justo iniciar pero, verás delante tuyo el punto final para derrotarlo.
-
-El jugador tendrá que moverse por los diferentes caminos para destruir los 3 puntos débiles.
-
-Habrá checkpoints distribuidos por cada recorrido junto con enemigos de todo tipo.
-
-Se combinarán todas las habilidades aprendidas hasta el momento a excepción de la dinámica de las puertas.
-
-Al destruir los 3 núcleos solo tienes que dirigirte al punto débil final, y cuando lo destruies (de un golpe), se crea un efecto 2D que cubre la pantalla completamente y aparecen unos créditos y el nombre del juego.
-
-Después de eso (unos 5 segundos) aparece la cinemática final.
+* Combination of previous elements except for doors and keys.
+* The boss level will have a new structure with 3 weak points to destroy, along with the last weak point that will be at the beggining of the stage but protected by a shield, so the player will need to destroy the other 3 before.
+* The player will see just at the beggining the 3 weak points behind walls so you wouldn't be able to destoy them from the first area. 
+* The level will have a labyrinthine design.
+* The player will have to move for the 3 different paths to get to the weak points.
+* After destroying the last weak point with its animations a fade effect witha 2D texture that covers the screen with blood the game credits appear with our names and the title of the game.
+* Then the last cinematic appears with the complete game credits.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
