@@ -357,7 +357,7 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 - Complete the level with less than the maximum time to get a (*).
     
 ## Level 1
-*### Environment Description
+* ###Environment Description
 
 - It has more green tones and more vegetation, as well as houses that will be in the background to make the player feel that he is not that in the mess yet.
 
@@ -379,7 +379,7 @@ Obstacle que es trenca (apren atac tornar a petar lo que sigui per conseguir el 
 Plataforma basica
 
 
-*### Stage 1.2
+* ###Stage 1.2
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -390,7 +390,7 @@ Porta + salt en paret (conseguir clau adalt) i obrir
 Atac en baixada
 Plataforma que es trenca
 
-*### Stage 1.3
+* ###Stage 1.3
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -398,13 +398,13 @@ Plataforma que es trenca
 conjunto de lo anterior + enemigos que se suicidan cayendo y ascensor esquivando pinchos para conseguir coleccionable
 
 ## Level 2
-  *### Environment Description
+  * ###Environment Description
 
 It has more yellowish tones and less vegetation to make the player feel more in the danger. It has destroyed houses and more enemies.
 
 The background tone goes darker as well.
 
-*### Stage 2.1
+* ###Stage 2.1
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -413,7 +413,7 @@ Wall jump/slide
 Atac fort
 Shield enemy
 
-*### Stage 2.2
+* ###Stage 2.2
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -422,7 +422,7 @@ Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con
 Fake walls
 Wall slide proaso(pozo deslizando para calcular salto.
 
-*### Stage 2.3**
+* ###Stage 2.3
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -432,11 +432,11 @@ Fake walls
 Wall slide proaso(pozo deslizando para calcular salto.
 
 ## Level 3
-*### Environment Description**
+* ###Environment Description
 
 You're inside the monster now, so the tones will be darker and vegetation completely disappears (except for some trunks and rocks that will be as background elements). The main texture will be a mix between flesh and fluid with dark red and skin tones. And orange-yellow for the gastric fluids (the level hazard).
 
-*### Stage 3.1**
+* ###Stage 3.1
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -445,7 +445,7 @@ Defensa(només serveix pels ranged, et pots moure amb la defensa) obligar a que 
 Range enemy
 Utilizar la defensa para poder matar rangeds
 
-*### Stage 3.2**
+* ###Stage 3.2
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
@@ -455,7 +455,7 @@ Saltos proasos(pou/porta) abajo te matas con bilis
 Práctica de conjunto de ranged + otros para utilizar defensa
 Acabas el nivel 3.2 huyendo de la bilis entrando por obligacion en un pozo y cuando empiezas a subir ya no te deja bajar a medida que subes salen obstaculos en las paredes para hacerlo mas tenso una vez llega arriba para y te tienes que tirar por un pozo para a ####bajo
 
-*### Stage 3.3**
+* ###Stage 3.3
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
