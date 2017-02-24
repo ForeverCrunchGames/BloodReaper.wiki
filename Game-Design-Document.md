@@ -23,12 +23,10 @@
  * [Modes](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#modes)
 
 * [Levels](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
- * Props
-   * Common
-   * Level Tutorial
-   * Island 1
-   * Island 2
-   * Island 3
+ * [Common Objectives](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
+ * [Level 1](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
+ * [Level 2](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
+ * [Level 3](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
 * [Lore and history](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#lore) 
 * [World description](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#world-description) 
 * Extra:
