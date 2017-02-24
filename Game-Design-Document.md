@@ -109,6 +109,8 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/keyboard.png)
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Cameras
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
@@ -201,6 +203,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - The icon will have a small pop-up when the attack is used.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Enemies
 
 - **Enemy Melee:** this enemy is small, fast and weak and easy to kill (with only one hit). It will follow the player and attack when it gets into his range.
