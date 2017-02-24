@@ -390,29 +390,20 @@ It has more green tones and more vegetation, as well as houses that will be in t
   * **Stage Map**
   * **Level Flow**
 
-The first stage will begin with the first cinematic and will introduce the player to the basic movement mechanics like moving or jumping with boxes and trunks that obstaculizes the player and to some elements like the spawner that will have no use at all but to introduce the player to the environment (later on will understand the use of it).
+**Elements and mechanics introduced in stage:**
 
-You will get the sword at the mid stage (with its animations and), and you will see your life decrease with the time, abut a little further you will see a spawner fountain without the spawner element, and then you will understad its use.
-
-Some hazards will be placed as well to make the level a little more challenging and basic platforms.
-
-**Elements and mechanics introduced:**
-
-
-
-
-
-Primera cinemática
-Moviment lateral
-Spawner que no ho sabrás utilitzar
-“Caixes” o algo que es pot petar pero no ho sabrá el jugador encara
-Salt(tronc tumbat que tens que superar)
-Consegueixes l’ espasa
-La vida et baixa(advices, troç pla)
-Font de vida sense spawn
-Hazards
-Obstacle que es trenca (apren atac tornar a petar lo que sigui per conseguir el coleccionable)
-Plataforma basica
+* First cinematic.
+* Lateral movment mechanic introduction.
+* Spawner without use (to introduce th eplayer to the environment.
+* Boxes and destructibe elements not destroyable yet (player doesn't has the sword).
+* Trunk lying down the way, player has to jump it (here learns jump).
+* Sword with its environment (big dragon skeleton and sword in the middle).
+* Your life decreases (you realize about the mechanic).
+* Spawner fountain without ball (doesn't spawn enemies), and when you get on it you gain life (you learn the mechanic), and if you die later on the stage you realize that it serves as checkpoint too.
+* Basic Spikes Hazards.
+* Destructible obstacle (the player learns to hit things).
+* Collectable behind a wood wall (the player has to destroy it to get it), here he discovers about the collectables.
+* Basic platforms where he can jump on
 
 ###Stage 1.2
 
@@ -420,11 +411,14 @@ Plataforma basica
   * **Stage Map**
   * **Level Flow**
 
-Enemic(melee)
-Spawner
-Porta + salt en paret (conseguir clau adalt) i obrir
-Atac en baixada
-Plataforma que es trenca
+**Elements and mechanics introduced in stage:**
+
+* Basic melee enemy (he learns to fight enemies and discovers that with every kill he gains life).
+* Spawner introduction (he discovers about spawners and how to disable them).
+* Door.
+* You see a key next to you (in an upper position) but to get it you cant simply walk to it, you will have to use the jump wall to wall to get it (like super meat boy) and player learns the mechanic.
+* Attack while sliding mechanic (the player can attack while sliding an acclivity to kill enemies on its path, like in _New Super Mario Bros_).
+* Falling platform (platform with physics, with a more deteriorated look and will descend with an increasing speed when player jumps on it, so he can't stay for too long on it).
 
 ###Stage 1.3
 
@@ -432,7 +426,10 @@ Plataforma que es trenca
   * **Stage Map**
   * **Level Flow**
 
-conjunto de lo anterior + enemigos que se suicidan cayendo y ascensor esquivando pinchos para conseguir coleccionable
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
+* Collecable with obstacles between you and it making it optional to get.
 
 ## Level 2
 
@@ -448,9 +445,12 @@ The background tone goes darker as well.
   * **Stage Map**
   * **Level Flow**
 
-Wall jump/slide
-Atac fort
-Shield enemy
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
+* Here he will learn the wall jump/slide dynamic
+* The player will learn the stronger attack hability
+* A few steps after learning the hablility he will find the **Charged Enmey** and how its behavior is, so will have to kill it.
 
 ###Stage 2.2
 
@@ -458,9 +458,11 @@ Shield enemy
   * **Stage Map**
   * **Level Flow**
 
-Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con 
-Fake walls
-Wall slide proaso(pozo deslizando para calcular salto.
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
+* Falling rocks that will destroy a part of the floor under you, making you fall in a well.
+* The player will improve his wall jump hability because he will be forced to get out the well jumping wall to wall, but the wall will have some hazards placed so he will have to calculate a precise jump every time.
 
 ###Stage 2.3
 
@@ -468,9 +470,10 @@ Wall slide proaso(pozo deslizando para calcular salto.
   * **Stage Map**
   * **Level Flow**
 
-Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con 
-Fake walls
-Wall slide proaso(pozo deslizando para calcular salto.
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
+* At the end of level 3 you learn the _shield_ hability and you practice it with the first ranged enemy you find in the game but just after killing it you are eaten by the final boss.
 
 ## Level 3
 
@@ -484,9 +487,11 @@ You're inside the monster now, so the tones will be darker and vegetation comple
   * **Stage Map**
   * **Level Flow**
 
-Defensa(només serveix pels ranged, et pots moure amb la defensa) obligar a que se use para que el jugador lo aprenda (cuando la utilizas sale en la ui la duración de ésta.
-Range enemy
-Utilizar la defensa para poder matar rangeds
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
+* He puts in practice the _shield_ hability with more ranged enemies.
+
 
 ###Stage 3.2
 
@@ -494,6 +499,9 @@ Utilizar la defensa para poder matar rangeds
   * **Stage Map**
   * **Level Flow**
 
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
 Bilis/lava salto para evitar tot el nivel escapant de la lava
 Saltos proasos(pou/porta) abajo te matas con bilis
 Práctica de conjunto de ranged + otros para utilizar defensa
@@ -505,6 +513,9 @@ Acabas el nivel 3.2 huyendo de la bilis entrando por obligacion en un pozo y cua
   * **Stage Map**
   * **Level Flow**
 
+**Elements and mechanics introduced in stage:**
+
+* Combination of previous elements.
 3 corazones(puntos débiles) a matar para poder matar el último de ellos más grande
 Te salen todos los tipos de enemigos vistos antes para combinar mecánicas para poder superar la stage.
 
