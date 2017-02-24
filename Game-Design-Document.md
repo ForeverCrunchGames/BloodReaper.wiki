@@ -462,8 +462,6 @@ Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con
 Fake walls
 Wall slide proaso(pozo deslizando para calcular salto.
 
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-
 ## Level 3
 
 ###Environment Description
