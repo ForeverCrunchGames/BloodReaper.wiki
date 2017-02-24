@@ -344,17 +344,139 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 
 #Levels
 
- ## Props
-   ###Common
-     - Chrystals (3 types)
-     - Plants (5 types)
-     - Rocks (4 types for little, mid and large)
-     - Blocking rock
-     - Blocking tree log
-   ### Level Tutorial
-   ### Island 1
-   ### Island 2
-   ### Island 3
+###Common Objectives
+
+####Primary objectives
+
+- Get to point A to point B.
+
+####Secondary objectives
+
+- Get the collectable on every stage.
+- Try to die minimum times possible to get a (*).
+- Get more than the minimum score to get a (*).
+- Complete the level with less than the maximum time to get a (*).
+    
+## Level 1
+### Environment Description
+
+- It has more green tones and more vegetation, as well as houses.
+
+### Stage 1.1
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Primera cinemática
+Moviment lateral
+Spawner que no ho sabrás utilitzar
+“Caixes” o algo que es pot petar pero no ho sabrá el jugador encara
+Salt(tronc tumbat que tens que superar)
+Consegueixes l’ espasa
+La vida et baixa(advices, troç pla)
+Font de vida sense spawn
+Hazards
+Obstacle que es trenca (apren atac tornar a petar lo que sigui per conseguir el coleccionable)
+Plataforma basica
+
+
+### Stage 1.2
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Enemic(melee)
+Spawner
+Porta + salt en paret (conseguir clau adalt) i obrir
+Atac en baixada
+Plataforma que es trenca
+
+### Stage 1.3
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+conjunto de lo anterior + enemigos que se suicidan cayendo y ascensor esquivando pinchos para conseguir coleccionable
+
+## Level 2
+### Environment Description
+
+It has more yellowish tones and less vegetation to make the player feel more in the danger. It has destroyed houses and more enemies.
+
+The background tone goes darker as well.
+
+### Stage 2.1
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Wall jump/slide
+Atac fort
+Shield enemy
+
+### Stage 2.2
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con 
+Fake walls
+Wall slide proaso(pozo deslizando para calcular salto.
+
+### Stage 2.3
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con 
+Fake walls
+Wall slide proaso(pozo deslizando para calcular salto.
+
+## Level 3
+### Environment Description
+
+You're inside the monster now, so the tones will be darker and vegetation completely disappears (except for some trunks and rocks that will be as background elements). The main texture will be a mix between flesh and fluid with dark red and skin tones. And orange-yellow for the gastric fluids (the level hazard).
+
+### Stage 3.1
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Defensa(només serveix pels ranged, et pots moure amb la defensa) obligar a que se use para que el jugador lo aprenda (cuando la utilizas sale en la ui la duración de ésta.
+Range enemy
+Utilizar la defensa para poder matar rangeds
+
+### Stage 3.2
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+Bilis/lava salto para evitar tot el nivel escapant de la lava
+Saltos proasos(pou/porta) abajo te matas con bilis
+Práctica de conjunto de ranged + otros para utilizar defensa
+Acabas el nivel 3.2 huyendo de la bilis entrando por obligacion en un pozo y cuando empiezas a subir ya no te deja bajar a medida que subes salen obstaculos en las paredes para hacerlo mas tenso una vez llega arriba para y te tienes que tirar por un pozo para abajo
+
+### Stage 3.3
+#### Beat Chart
+#### Stage Map
+#### Level Flow
+
+3 corazones(puntos débiles) a matar para poder matar el último de ellos más grande
+Te salen todos los tipos de enemigos vistos antes para combinar mecánicas para poder superar la stage.
+
+El nivel tendrá un diseño laberíntico donde al principio verás los 3 objetivos pero desde el inicio no puedas acceder a ellos.
+
+A la vista, justo iniciar pero, verás delante tuyo el punto final para derrotarlo.
+
+El jugador tendrá que moverse por los diferentes caminos para destruir los 3 puntos débiles.
+
+Habrá checkpoints distribuidos por cada recorrido junto con enemigos de todo tipo.
+
+Se combinarán todas las habilidades aprendidas hasta el momento a excepción de la dinámica de las puertas.
+
+Al destruir los 3 núcleos solo tienes que dirigirte al punto débil final, y cuando lo destruies (de un golpe), se crea un efecto 2D que cubre la pantalla completamente y aparecen unos créditos y el nombre del juego.
+
+Después de eso (unos 5 segundos) aparece la cinemática final.
 
 ***
 
