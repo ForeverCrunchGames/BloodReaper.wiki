@@ -91,7 +91,6 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 - Dynamics:
   - Jump attack: attack while jumping. To attack certain points out of your reach. 
   - Jump wall to wall: you can jump from wall to wall while you are sliding on it to get to higher places of the level (or lower).
- 
 
 ## Controls
 
@@ -169,12 +168,17 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 ***
 
 #Game Elements
+
 ## User Interface
+
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
 ###Gameplay
+
 ![Gameplay UI](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
 ![Life Bar](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_01.png)
+
 ### Life Bar
+
 - Sprite 2D, non-diegetic type.
 - Life bar sprite animation where a blood is pumping from hand to sword accompanied with a bump sound. 
 - Red bar decreases over time from right to left.
@@ -184,6 +188,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - The sword of the player is connected to the amount of life that he has, as more life more the sword glows.. 
 
 #### Time & Score
+
 - Sprite 2D, non-diegetic.
 - Time contained on a sphere.
 - If time overpass sphere size limits, the font sieze will decrease.
@@ -192,11 +197,14 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - When socre increases, it makes a sound and the number of the amount is added to the actual score increasing the number.
  
 #### Item inventory
+
 - Inventory is under the time/score sprites, when ever you get a key or any other item, it goes there.
 - The icons will be represented as a 2D sprite, and it will have a bouncing animation (very disimulated).
 
 ![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
+
 #### Attack icons
+
 - 3 icons that represent every attack hability of the player, with a diamond like shape.
 - They will be place in the mid-bottom of the screen.
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
@@ -236,9 +244,11 @@ This enemy can hit and open walls that will open hidden locations, so the player
 ## Items
 
 ###Keys
+
 There are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
 
 ###Stones of Knowledge
+
 Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
 When you get all 3 you will unlock a pice of the lore in the form of an ancient rune. In it it will be a text and an image in representation of that piece of history.
@@ -246,6 +256,7 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
 ## Level Mechanics
 
 ### Doors System
+
 - Logic:
   - If player gets one of the keys, it plays a sound, and it goes to the inventory UI.
   - If the player is in front of the door with the right key, the door opens making an animation with a sound, aswell as a glow effect comming from door and the key disappears from inventory.
@@ -290,6 +301,7 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
 We designed a modular system based in a 3D tiled environment, so all tiles can be combined between them to create many types of islands.
 
 #### Standard Platforms
+
 - Logic: Simple platform with a predefined path. + Bounce effect when jumping on it (gravity effect).
 - Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
 - Tris: Small 500, big 1000.
@@ -560,8 +572,6 @@ The environment is based on a rock land, and basic runic human infrastucture. Th
 
  - Level 03: Will have no houses or vegetation at all, only rocks and floating pieces of crushed island, making if feel more degradated.
 **_Color Palette Level 03_**
-
-
 
 ###Architecture
 
