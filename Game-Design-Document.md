@@ -422,8 +422,6 @@ Plataforma que es trenca
 
 conjunto de lo anterior + enemigos que se suicidan cayendo y ascensor esquivando pinchos para conseguir coleccionable
 
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-
 ## Level 2
 
 ###Environment Description
