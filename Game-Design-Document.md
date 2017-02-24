@@ -378,7 +378,6 @@ Hazards
 Obstacle que es trenca (apren atac tornar a petar lo que sigui per conseguir el coleccionable)
 Plataforma basica
 
-
 * ###Stage 1.2
   * **Beat Chart**
   * **Stage Map**
