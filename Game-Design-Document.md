@@ -277,6 +277,13 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
   - Textures: same materials and UV set as the door.
 
 ### Platforms
+
+#### Common platforms design
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/0262de4fdba9f643c02ad0734b725442641d3fad/WikiResources/Tiles_Design_v1.png)
+
+We designed a modular system based in a 3D tiled environment, so all tiles can be combined between them to create many types of islands.
+
 #### Standard Platforms
 - Logic: Simple platform with a predefined path. + Bounce effect when jumping on it (gravity effect).
 - Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
