@@ -386,9 +386,9 @@ It has more green tones and more vegetation, as well as houses that will be in t
 
 ###Stage 1.1
 
-  * ####**Beat Chart**
-  * ####**Stage Map**
-  * ####**Level Flow**
+  * ####Beat Chart
+  * ####Stage Map
+  * ####Level Flow
 
 The first stage will begin with the first cinematic and will introduce the player to the basic movement mechanics like moving or jumping with boxes and trunks that obstaculizes the player and to some elements like the spawner that will have no use at all but to introduce the player to the environment (later on will understand the use of it).
 
