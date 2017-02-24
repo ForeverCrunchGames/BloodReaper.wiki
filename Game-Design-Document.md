@@ -276,6 +276,8 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ### Platforms
 
 #### Common platforms design
@@ -301,6 +303,8 @@ We designed a modular system based in a 3D tiled environment, so all tiles can b
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ###Destructible props
 
 There are two kind of destructible elements or props in the game
@@ -319,6 +323,8 @@ Those walls will be placed normally near a charged enemies. Behind these walls i
 
 Will be in a vertical position blocking the path so the player will need to destroy them to keep moving.
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ##Modes
 
 ###Campaign Mode
@@ -332,6 +338,8 @@ _**NOTE:**_ When it comes to the punctuation and collectables, once the player g
 
 If the player wants to get the 3 stars will have to make a high score, and get the 3 collectables in the same game, even if he get it before (because it's a piece of lore, once you get it you don't necessary have to get it again, only if you want to beat the previous score).
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ###Arcade Mode
 
 ####**King of the Hill** 
@@ -344,6 +352,7 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
   - When the player gets killed he will have to wait for 3 seconds to respawn again.
   - To capture the spawn players must get in it and instantly will turn on the player's color (red or blue).
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
 
@@ -363,6 +372,8 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 - Get more than the minimum score to get a (*).
 - Complete the level with less than the maximum time to get a (*).
     
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Level 1
 
 ###Environment Description
@@ -407,6 +418,8 @@ Plataforma que es trenca
 
 conjunto de lo anterior + enemigos que se suicidan cayendo y ascensor esquivando pinchos para conseguir coleccionable
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Level 2
 
 ###Environment Description
@@ -444,6 +457,8 @@ Wall slide proaso(pozo deslizando para calcular salto.
 Pedres que cauen (hueco piedra bajando) te caes y tienes que salir con 
 Fake walls
 Wall slide proaso(pozo deslizando para calcular salto.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Level 3
 
@@ -494,6 +509,8 @@ Se combinarán todas las habilidades aprendidas hasta el momento a excepción de
 Al destruir los 3 núcleos solo tienes que dirigirte al punto débil final, y cuando lo destruies (de un golpe), se crea un efecto 2D que cubre la pantalla completamente y aparecen unos créditos y el nombre del juego.
 
 Después de eso (unos 5 segundos) aparece la cinemática final.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ***
 
