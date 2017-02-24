@@ -361,7 +361,7 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 
 - It has more green tones and more vegetation, as well as houses that will be in the background to make the player feel that he is not that in the mess yet.
 
-*### Stage 1.1
+* ###Stage 1.1
   * **Beat Chart**
   * **Stage Map**
   * **Level Flow**
