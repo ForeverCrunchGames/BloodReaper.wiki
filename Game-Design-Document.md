@@ -24,9 +24,9 @@
 
 * [Levels](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
  * [Common Objectives](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
- * [Level 1](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
- * [Level 2](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
- * [Level 3](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#levels)
+ * [Level 1](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-1)
+ * [Level 2](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-2)
+ * [Level 3](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-3)
 * [Lore and history](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#lore) 
 * [World description](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#world-description) 
 * Extra:
