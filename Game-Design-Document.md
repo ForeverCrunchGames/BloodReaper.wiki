@@ -403,7 +403,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Basic Spikes Hazards.
 * Destructible obstacle (the player learns to hit things).
 * Collectable behind a wood wall (the player has to destroy it to get it), here he discovers about the collectables.
-* Basic platforms where he can jump on
+
 
 ###Stage 1.2
 
@@ -418,6 +418,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Door.
 * You see a key next to you (in an upper position) but to get it you cant simply walk to it, you will have to use the jump wall to wall to get it (like super meat boy) and player learns the mechanic.
 * Attack while sliding mechanic (the player can attack while sliding an acclivity to kill enemies on its path, like in _New Super Mario Bros_).
+* Basic platforms where he can jump on.
 
 ###Stage 1.3
 
