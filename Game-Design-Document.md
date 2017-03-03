@@ -418,7 +418,6 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Door.
 * You see a key next to you (in an upper position) but to get it you cant simply walk to it, you will have to use the jump wall to wall to get it (like super meat boy) and player learns the mechanic.
 * Attack while sliding mechanic (the player can attack while sliding an acclivity to kill enemies on its path, like in _New Super Mario Bros_).
-* Falling platform (platform with physics, with a more deteriorated look and will descend with an increasing speed when player jumps on it, so he can't stay for too long on it).
 
 ###Stage 1.3
 
@@ -430,6 +429,8 @@ It has more green tones and more vegetation, as well as houses that will be in t
 
 * Combination of previous elements.
 * Collecable with obstacles between you and it making it optional to get.
+* Falling platform (platform with physics, with a more deteriorated look and will descend with an increasing speed when player jumps on it, so he can't stay for too long on it).
+
 
 ## Level 2
 
