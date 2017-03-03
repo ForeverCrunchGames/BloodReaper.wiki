@@ -374,9 +374,9 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 ####Secondary objectives
 
 - Get the collectable on every stage.
-- Try to die minimum times possible to get a (*).
-- Get more than the minimum score to get a (*).
-- Complete the level with less than the maximum time to get a (*).
+- Try to die minimum times possible to get a 🌟.
+- Get more than the minimum score to get a 🌟 .
+- Complete the level with less than the maximum time to get a 🌟 .
 
 ## Level 1
 
@@ -390,19 +390,57 @@ It has more green tones and more vegetation, as well as houses that will be in t
   * **Stage Map**
   * **Level Flow**
 
+  * **Duration**: 2min.
+
 **Elements and mechanics introduced in stage:**
 
 * First cinematic.
+* Full of vegetation and happy tones.
 * Lateral movment mechanic introduction.
-* Spawner without use (to introduce the player to the environment.
-* Boxes and destructibe elements not destroyable yet (player doesn't has the sword).
+* Spawner without use in the background (to introduce the player to the environment).
+* Boxes and destructibe elements not destroyable yet, with collectionable (player doesn't has the sword).
 * Trunk lying down the way, player has to jump it (here learns jump).
+* Mountain up with a little parkour.
+* Sad and coold tones in the top of the mountain 
 * Sword with its environment (big dragon skeleton and sword in the middle).
+* Obtain the sword
 * Your life decreases (you realize about the mechanic).
+* Mountain down.
 * Spawner fountain without ball (doesn't spawn enemies), and when you get on it you gain life (you learn the mechanic), and if you die later on the stage you realize that it serves as checkpoint too.
-* Basic Spikes Hazards.
+* Basic Spikes Hazards. (if die, learn spawning mechanic)
 * Destructible obstacle (the player learns to hit things).
-* Collectable behind a wood wall (the player has to destroy it to get it), here he discovers about the collectables.
+* (optional) Collectable behind the first obstacle (the player has to destroy it to get it), here he discovers about the collectables.
+* Encounters the ship and leave the island and show puntuation
+
+
+**Graphical elements introduced in order:**
+
+* First cinematic (explains who are you, why you are in the Avre island and the concept of the plague).
+* Ship with background travel
+* Player jumping off the ship (scripted).
+* Island 1 graphics (green tones)
+* Destroyed village
+* Open/Destroyed door
+* Mystical stone (jump)
+* Trunk blocking
+* Destroyable element
+* Spawners in the background
+* Background destroyed islands during all level
+* Mountain
+* skulls/death elements
+* Trees without vegetation
+* Snow effect or similar
+* Darker tones
+* Avrae skeleton
+* Sword altar (state change, cinematic/animation, spawnpoint)
+* Mystical stone (tutorial life)
+* Spawner without enemies
+* Mystical stone (tutorial attack)
+* Destroyable element 
+* Mystical stone (tutorial die/respawn)
+* Hazzard spikes
+* Ship
+* Puctuation
 
 
 ###Stage 1.2
