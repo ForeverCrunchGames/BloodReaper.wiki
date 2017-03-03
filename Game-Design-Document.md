@@ -37,7 +37,7 @@
 
 #Introduction
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Cover_01.jpg)
+![](![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Cover_02.jpg))
 
 ##Overview
 >####Type: 
@@ -394,7 +394,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 
 * First cinematic.
 * Lateral movment mechanic introduction.
-* Spawner without use (to introduce th eplayer to the environment.
+* Spawner without use (to introduce the player to the environment.
 * Boxes and destructibe elements not destroyable yet (player doesn't has the sword).
 * Trunk lying down the way, player has to jump it (here learns jump).
 * Sword with its environment (big dragon skeleton and sword in the middle).
