@@ -243,6 +243,8 @@ This enemy can hit and open walls that will open hidden locations, so the player
 - **Spikes:** placed in some places so the player must avoid them, causes instant death.
 - **Crushing Rocks:** Rocks with a trajectory that will crush with the ground or other moving platforms or even other moving rocks aswell and crush, if the player gets in the trajectory of one of thoose rocks will get insta killed. The rocks can move in the **X** axis as the **Y** axis aswell.
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hazards.PNG)
+
 ## Items
 
 ###Keys
@@ -284,7 +286,9 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
     - Normal map
     - Do 3 sprite icons for inventory (mesures not defined yet)
     - Metallic or Specular
-    - Emissive in white (to change the color in unity)
+    - Emissive in white (to change the color in unity).
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/door.PNG)
 
 - Key Model:
   - 1 mesh
@@ -295,6 +299,8 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
 ### Platforms
 
 #### Common platforms design
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/platforma.PNG)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/0262de4fdba9f643c02ad0734b725442641d3fad/WikiResources/Tiles_Design_v1.png)
 
@@ -325,6 +331,8 @@ There are two kind of destructible elements or props in the game
 ####Trunks
 
 The trunks will be placed and will serve as a tutorial element for the player. He will be able to destroy them to practice the abilities he learns.
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/trunks.PNG)
 
 ####Doors/Destroyed house walls
 
