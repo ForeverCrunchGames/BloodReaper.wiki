@@ -183,8 +183,12 @@ Camera reference: Trine
 
 ### Gameplay
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
+#### MockUp 01
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
+#### MockUp 02
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_in_game.png)
+#### MockUp 03
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_ingame_02.png)
 
 ### Life Bar
 
@@ -221,7 +225,11 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 
 #### SpriteSheets
 
-
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/MainIcons.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/swordSpritesheet.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/skull.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hitsword.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hand.png)
 
 ## Enemies
 
