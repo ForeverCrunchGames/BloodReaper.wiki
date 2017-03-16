@@ -157,7 +157,7 @@ Camera reference: Trine
 
 ### Screens flow
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/SreenFlow.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Menu%20Flow%20v1.png)
 
 ### Screens main buttons
 - Exit Game Button.
