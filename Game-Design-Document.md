@@ -594,7 +594,7 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 
 ***
 
-#Lore
+# Lore
 
 After the great cataclysm, the land crashed and began to levitate. Centuries passed, and humans began to adapt to the new 
 world. But one day, something came from the deep of the planet, something emerged, a enemy capable to destroy everything in it's path, hunger for **Levita**, the stone that came from the skies and makes the land levitate. From that stone, the creature was giving born to many monsters that he was emitting from inside and spreading around, killing everythinbg in their path...
