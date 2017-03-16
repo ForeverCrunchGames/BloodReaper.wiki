@@ -140,13 +140,17 @@ Camera reference: Trine
 
 ## Screens
 
+### Title Screen Mockup/Intro 
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Title_Mocap.png)
+
 ### Main Menu
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_03.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Maquetado_MainMenu.png)
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mockup_MainMenu.png)
 
 ### New Game Screen
-
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_02.png)
 
 ### Options Screen
 
