@@ -57,7 +57,7 @@ Low
 #### Controllers:
 * Keyboard 
 * Xbox 360 
-* Xbox1 
+* Xbox One 
 * Ps3 
 * Ps4
 
