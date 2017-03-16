@@ -108,6 +108,8 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/keyboard.png)
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Cameras
 Camera in prespective with a fov of 30 degrees pointing to the player with a side view.
 The camera will follow the player with a smoothly, and it will anticipate to their moviments and map events (triggers)
@@ -137,6 +139,8 @@ Camera reference: Trine
   * ENTERE/SPACE to select
   * BACKWARDS/ESCAPE to go to previos screen.
   * W/A/S/D and arrows to move through the buttons
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Screens
 
@@ -231,6 +235,8 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hitsword.png)
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hand.png)
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Enemies
 
 - **Enemy Melee:** this enemy is small, fast and weak and easy to kill (with only one hit). It will follow the player and attack when it gets into his range.
@@ -256,11 +262,15 @@ This enemy can hit and open walls that will open hidden locations, so the player
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Ranged%20AI%20Logic%20v1.png)
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Hazards
 - **Spikes:** placed in some places so the player must avoid them, causes instant death.
 - **Crushing Rocks:** Rocks with a trajectory that will crush with the ground or other moving platforms or even other moving rocks aswell and crush, if the player gets in the trajectory of one of thoose rocks will get insta killed. The rocks can move in the **X** axis as the **Y** axis aswell.
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hazards.PNG)
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Items
 
@@ -273,6 +283,8 @@ There are 3 keys, each one of them opens a different door. You can have more tha
 Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
 When you get all 3 you will unlock a pice of the lore in the form of an ancient rune. In it it will be a text and an image in representation of that piece of history.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Level Mechanics
 
@@ -312,6 +324,8 @@ When you get all 3 you will unlock a pice of the lore in the form of an ancient 
   - Style: each one with a diferent color (3 types).
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ### Platforms
 
@@ -408,6 +422,8 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 - Get more than the minimum score to get a 🌟 .
 - Complete the level with less than the maximum time to get a 🌟 .
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ## Level 1
 
 ### Environment Description
@@ -472,6 +488,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Ship
 * Puctuation
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ### Stage 1.2
 
@@ -488,6 +505,8 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Attack while sliding mechanic (the player can attack while sliding an acclivity to kill enemies on its path, like in _New Super Mario Bros_).
 * Basic platforms where he can jump on.
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ### Stage 1.3
 
   * **Beat Chart**
@@ -500,6 +519,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Collecable with obstacles between you and it making it optional to get.
 * Falling platform (platform with physics, with a more deteriorated look and will descend with an increasing speed when player jumps on it, so he can't stay for too long on it).
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Level 2
 
@@ -522,6 +542,8 @@ The background tone goes darker as well.
 * The player will learn the stronger attack hability
 * A few steps after learning the hablility he will find the **Charged Enmey** and how its behavior is, so will have to kill it.
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ### Stage 2.2
 
   * **Beat Chart**
@@ -534,6 +556,8 @@ The background tone goes darker as well.
 * Falling rocks that will destroy a part of the floor under you, making you fall in a well.
 * The player will improve his wall jump hability because he will be forced to get out the well jumping wall to wall, but the wall will have some hazards placed so he will have to calculate a precise jump every time.
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
 ### Stage 2.3
 
   * **Beat Chart**
@@ -544,6 +568,8 @@ The background tone goes darker as well.
 
 * Combination of previous elements.
 * At the end of level 3 you learn the _shield_ hability and you practice it with the first ranged enemy you find in the game but just after killing it you are eaten by the final boss.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Level 3
 
@@ -563,6 +589,7 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 * He puts in practice the _shield_ hability with more ranged enemies.
 * Introduction to the bile/lava hazard (same use as spikes).
 
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ### Stage 3.2
 
@@ -574,6 +601,8 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 
 * Combination of previous elements.
 * At the end of the stage, bile will increase its level and the player will have to keep moving constatnly to scape, jumping, and going up using the wall slide hability to get to the end and proceed to the boss stage.
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ### Stage 3.3
 
