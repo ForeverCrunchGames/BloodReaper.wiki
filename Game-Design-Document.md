@@ -180,10 +180,11 @@ Camera reference: Trine
 ## User Interface
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
+
 ### Gameplay
 
-![Gameplay UI](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
-![Life Bar](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_01.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
 
 ### Life Bar
 
@@ -217,6 +218,10 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - They will be place in the mid-bottom of the screen.
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
 - The icon will have a small pop-up when the attack is used.
+
+#### SpriteSheets
+
+
 
 ## Enemies
 
