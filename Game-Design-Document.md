@@ -1,24 +1,24 @@
 # Index
 
-* [Introduction] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
+* [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
   
-* [Mechanics] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#mechanics)
- * [Cameras] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
- * [Controls] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
+* [Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#mechanics)
+ * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
+ * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
 
-* [Menus/Flow] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
+* [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
 
-* [Game Elements] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#game-elements)
- * [User Interface] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
- * [Enemies] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
- * [Hazards] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
- * [Items] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#items)
-    * [Keys] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#keys)
-    * [Stones of knowledge] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge)
- * [Level Mechanics] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
-    * [Doors System] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#doors-system)
-    * [Platforms] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
-    * [Destructible Props] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#destructible-props)
+* [Game Elements](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#game-elements)
+ * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
+ * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
+ * [Hazards](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
+ * [Items](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#items)
+    * [Keys](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#keys)
+    * [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge)
+ * [Level Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
+    * [Doors System](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#doors-system)
+    * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
+    * [Destructible Props](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#destructible-props)
 
  * [Modes](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#modes)
 
@@ -35,11 +35,11 @@
 
 ***
 
-#Introduction
+# Introduction
 
 ![](![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Cover_02.jpg))
 
-##Overview
+## Overview
 >####Type: 
 Plataformer, Hack & Slash
 ####View: 
