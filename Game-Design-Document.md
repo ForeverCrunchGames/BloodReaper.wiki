@@ -96,15 +96,15 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 **The player will be able to change the configuration of the controls in the main menu, but those ones are the main that will come the first time you open the game.**
 
-###Xbox ONE/360 controls
+### Xbox ONE/360 controls
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xbox.png)
 
-###PS4/PS3
+### PS4/PS3
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/ps4.png)
 
-###Keyboard
+### Keyboard
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/keyboard.png)
 
@@ -119,7 +119,7 @@ Camera reference: Trine
 
 ***
 
-#Menus and flow
+# Menus and flow
 
 ## Navigation Controls
 
@@ -138,28 +138,28 @@ Camera reference: Trine
   * BACKWARDS/ESCAPE to go to previos screen.
   * W/A/S/D and arrows to move through the buttons
 
-##Screens
+## Screens
 
-###Main Menu
+### Main Menu
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_03.png)
 
-###New Game Screen
+### New Game Screen
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_02.png)
 
-###Options Screen
+### Options Screen
 
-###Level Selection Screen
+### Level Selection Screen
  
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png) 
 
 
-###Screens flow
+### Screens flow
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/SreenFlow.png)
 
-###Screens main buttons
+### Screens main buttons
 - Exit Game Button.
 - Back Button.
 - Main Selection Buttons.
@@ -171,12 +171,12 @@ Camera reference: Trine
 
 ***
 
-#Game Elements
+# Game Elements
 
 ## User Interface
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
-###Gameplay
+### Gameplay
 
 ![Gameplay UI](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
 ![Life Bar](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_01.png)
@@ -247,11 +247,11 @@ This enemy can hit and open walls that will open hidden locations, so the player
 
 ## Items
 
-###Keys
+### Keys
 
 There are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
 
-###Stones of Knowledge
+### Stones of Knowledge
 
 Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
@@ -324,21 +324,21 @@ We designed a modular system based in a 3D tiled environment, so all tiles can b
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
 
-###Destructible props
+### Destructible props
 
 There are two kind of destructible elements or props in the game
 
-####Trunks
+#### Trunks
 
 The trunks will be placed and will serve as a tutorial element for the player. He will be able to destroy them to practice the abilities he learns.
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/trunks.PNG)
 
-####Doors/Destroyed house walls
+#### Doors/Destroyed house walls
 
 Will have a similar function like the trunks, they will serve as elements to be destroyed to practice abilities or simply to give some atmosphere to the game.
 
-####Fake Walls
+#### Fake Walls
 
 Those walls will be placed normally near a charged enemies. Behind these walls it will be hidden keys, as well as hidden objects like [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge), and only the Charged enemy will be able to destroy these walls, so the player must be in back  facing the wall and wait for the creature to charge and then avoid it so the monster will destroy it and then the player will be able to go in it
 
@@ -346,9 +346,9 @@ Will be in a vertical position blocking the path so the player will need to dest
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-##Modes
+## Modes
 
-###Campaign Mode
+### Campaign Mode
 
 - **New game:** This is the option that the player will choose if he wants to play the game from the beginning. Will introduce the player with the first cinematic and then with the tutorial. The game will be saved automatically after completing the stage so the player can continue it whenever he wants. 
 If there is a game loaded and you choose the new game option you will delete the previous game that was being played.
@@ -359,9 +359,9 @@ _**NOTE:**_ When it comes to the punctuation and collectables, once the player g
 
 If the player wants to get the 3 stars will have to make a high score, and get the 3 collectables in the same game, even if he get it before (because it's a piece of lore, once you get it you don't necessary have to get it again, only if you want to beat the previous score).
 
-###Arcade Mode
+### Arcade Mode
 
-####**King of the Hill** 
+#### **King of the Hill** 
 
 Is a 1v1 gamemode where the player must hold a single checkpoint for a period of 1 minute.
 The time cumulative, so if the player is holding it, for example, for 12 seconds and then gets killed, he will have 12 seconds in his score. Also there will be some Melee Basic Enemies that will spawn randomly tu put a little bit of a challenge and to help the player that's not controling the spawn to gain a little bit of extra life.
@@ -375,16 +375,16 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 
 ***
 
-#Levels
+# Levels
 
-###Common Objectives
+### Common Objectives
 
-####Primary objectives
+#### Primary objectives
 
 - Stages 1.1 - 3.2: Get to point A to point B.
 - Stage 3.3: Destroy all weak points and final weak point to complete the stage (destroy all boss weak points).
 
-####Secondary objectives
+#### Secondary objectives
 
 - Get the collectable on every stage.
 - Try to die minimum times possible to get a 🌟.
@@ -393,11 +393,11 @@ The time cumulative, so if the player is holding it, for example, for 12 seconds
 
 ## Level 1
 
-###Environment Description
+### Environment Description
 
 It has more green tones and more vegetation, as well as houses that will be in the background to make the player feel that he is not that in the mess yet.
 
-###Stage 1.1
+### Stage 1.1
 
   * **Beat Chart**
   * **Stage Map**
@@ -456,7 +456,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Puctuation
 
 
-###Stage 1.2
+### Stage 1.2
 
   * **Beat Chart**
   * **Stage Map**
@@ -471,7 +471,7 @@ It has more green tones and more vegetation, as well as houses that will be in t
 * Attack while sliding mechanic (the player can attack while sliding an acclivity to kill enemies on its path, like in _New Super Mario Bros_).
 * Basic platforms where he can jump on.
 
-###Stage 1.3
+### Stage 1.3
 
   * **Beat Chart**
   * **Stage Map**
@@ -486,13 +486,13 @@ It has more green tones and more vegetation, as well as houses that will be in t
 
 ## Level 2
 
-###Environment Description
+### Environment Description
 
 It has more yellowish tones and less vegetation to make the player feel more in the danger. It has destroyed houses and more enemies.
 
 The background tone goes darker as well.
 
-###Stage 2.1
+### Stage 2.1
 
   * **Beat Chart**
   * **Stage Map**
@@ -505,7 +505,7 @@ The background tone goes darker as well.
 * The player will learn the stronger attack hability
 * A few steps after learning the hablility he will find the **Charged Enmey** and how its behavior is, so will have to kill it.
 
-###Stage 2.2
+### Stage 2.2
 
   * **Beat Chart**
   * **Stage Map**
@@ -517,7 +517,7 @@ The background tone goes darker as well.
 * Falling rocks that will destroy a part of the floor under you, making you fall in a well.
 * The player will improve his wall jump hability because he will be forced to get out the well jumping wall to wall, but the wall will have some hazards placed so he will have to calculate a precise jump every time.
 
-###Stage 2.3
+### Stage 2.3
 
   * **Beat Chart**
   * **Stage Map**
@@ -530,11 +530,11 @@ The background tone goes darker as well.
 
 ## Level 3
 
-###Environment Description
+### Environment Description
 
 You're inside the monster now, so the tones will be darker and vegetation completely disappears (except for some trunks and rocks that will be as background elements). The main texture will be a mix between flesh and fluid with dark red and skin tones. And orange-yellow for the gastric fluids (the level hazard).
 
-###Stage 3.1
+### Stage 3.1
 
   * **Beat Chart**
   * **Stage Map**
@@ -547,7 +547,7 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 * Introduction to the bile/lava hazard (same use as spikes).
 
 
-###Stage 3.2
+### Stage 3.2
 
   * **Beat Chart**
   * **Stage Map**
@@ -558,7 +558,7 @@ You're inside the monster now, so the tones will be darker and vegetation comple
 * Combination of previous elements.
 * At the end of the stage, bile will increase its level and the player will have to keep moving constatnly to scape, jumping, and going up using the wall slide hability to get to the end and proceed to the boss stage.
 
-###Stage 3.3
+### Stage 3.3
 
   * **Beat Chart**
   * **Stage Map**
@@ -602,13 +602,13 @@ I the manace ever returned, humanity would be prepared...
 
 ***
 
-#World description
+# World description
 
-##Introduction
+## Introduction
 
 The world is a mix of ancien runic mysticism mixed with a primitive steampunk world.
 
-###Environment
+### Environment
 
 The environment is based on a rock land, and basic runic human infrastucture. The vegetation is not very abundant and green-yellowish tones.
 
@@ -622,9 +622,9 @@ The environment is based on a rock land, and basic runic human infrastucture. Th
  - Level 03: Will have no houses or vegetation at all, only rocks and floating pieces of crushed island, making if feel more degradated.
 **_Color Palette Level 03_**
 
-###Architecture
+### Architecture
 
-###Esthetics
+### Esthetics
 
 The sthetic of the game is based on a low poly, and plane color textures. But also we tried to avoid a very cartoonish style.
 
@@ -634,7 +634,7 @@ The main colors of the game are
 
 So players and enemies will have Red and Black as primary/sceondary colors, as well as normal maps making them the only elements in the game with normals.
 
-##References
+## References
 
 One of our main references is League of Legends in terms of _graphics_, also Journey and the Assassin's Creed Chronicles trilogy.
 
