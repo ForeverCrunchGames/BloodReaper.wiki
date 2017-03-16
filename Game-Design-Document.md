@@ -40,37 +40,37 @@
 ![](![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Cover_02.jpg))
 
 ## Overview
->####Type: 
+#### Type: 
 Plataformer, Hack & Slash
-####View: 
+#### View: 
 2.5D
-####Aesthetic:
+#### Aesthetic:
 Cartoon 3D
-####Adjectives: 
+#### Adjectives: 
 Bloody, Fast, Fantasy, Floating Islands
-####Target: 
+#### Target: 
 International, +16 ([PEGI](http://www.pegi.info/en/index))
-####Plataforms: 
+#### Plataforms: 
 PC & MAC
-####Computer graphic requirements:
+#### Computer graphic requirements:
 Low
-####Controllers:
+#### Controllers:
 * Keyboard 
 * Xbox 360 
 * Xbox1 
 * Ps3 
 * Ps4
 
->####Launch: 
+#### Launch: 
 Med. 2017
 
-##Gameplay
+## Gameplay
 
 Your objective is to get to the end of the level before you loose all you **HP**, so you will have to move very quick through the **non-lineal stage**, combining platform jumping, wall sliding and a handful of level mechanics. At the same time you will have to kill **Pronaks** (main enemies in the game), to absorb their energy and gain life.
 
 Through the levels you will find Pronak Spawners that you must destroy to stop their generation so the checkpoint will be activated and you will have a place to rest and recover HP during the frentic gameplay.
 
-##Synopsis
+## Synopsis
 
 Lidric, the best bounty hunter in the region gets involved in an adventure plenty of dangers. He must find the old sword made from the bones and energy of Avrae, the last dragon, to finish the menace of the _Pronak_ once again 
 
