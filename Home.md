@@ -12,7 +12,7 @@ You're a mercenary in a mission that will determinate the future of the world, s
 ***
 
 
-## [Game Design Document] (https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document)
+## [Game Design Document](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document)
 
 
 
