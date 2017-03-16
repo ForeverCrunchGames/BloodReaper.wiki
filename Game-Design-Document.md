@@ -178,16 +178,15 @@ Camera reference: Trine
 # Game Elements
 
 ## User Interface
-
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
-
 ### Gameplay
 
 #### MockUp 01
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_InGame_01.png)
 #### MockUp 02
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_in_game.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_00.jpg)
 #### MockUp 03
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_in_game.png)
+#### MockUp 04
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_ingame_02.png)
 
 ### Life Bar
