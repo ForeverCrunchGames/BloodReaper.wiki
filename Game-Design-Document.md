@@ -187,6 +187,7 @@ Camera reference: Trine
 #### MockUp 03
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_in_game.png)
 #### MockUp 04
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Maquetado_Ingame.png)
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_ingame_02.png)
 
 ### Life Bar
