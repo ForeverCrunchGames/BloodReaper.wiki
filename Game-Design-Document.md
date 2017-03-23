@@ -218,14 +218,14 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - Inventory is under the time/score sprites, when ever you get a key or any other item, it goes there.
 - The icons will be represented as a 2D sprite, and it will have a bouncing animation (very disimulated).
 
-![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
-
 #### Attack icons
 
 - 3 icons that represent every attack hability of the player, with a diamond like shape.
 - They will be place in the mid-bottom of the screen.
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
 - The icon will have a small pop-up when the attack is used.
+
+![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
 
 #### SpriteSheets
 
