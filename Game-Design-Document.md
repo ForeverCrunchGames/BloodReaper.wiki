@@ -232,10 +232,16 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - Score will be with a custom and big size font.
 - When socre increases, it makes a sound and the number of the amount is added to the actual score increasing the number.
  
-#### Item inventory
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/TimerScore.png)
+
+#### Items/inventory
 
 - Inventory is at the mid bottom of the screen, when ever you get a key or any other item, it will show for a second and then disappear to keep the screen clear, but if you press pause you will be able to look at them.
 - The icons will be represented as a 2D sprite, and it will have a bouncing animation (very disimulated).
+- The items will be **keys** and the **collectable**.
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/Keys.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/Collectable.png)
 
 #### Attack icons
 
@@ -244,6 +250,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
 - The icon will have a small pop-up when the attack is used.
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/Attacks.png)
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
