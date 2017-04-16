@@ -289,7 +289,7 @@ This enemy can hit and open walls that will open hidden locations, so the player
 - **Spikes:** placed in some places so the player must avoid them, causes instant death.
 - **Crushing Rocks:** Rocks with a trajectory that will crush with the ground or other moving platforms or even other moving rocks aswell and crush, if the player gets in the trajectory of one of thoose rocks will get insta killed. The rocks can move in the **X** axis as the **Y** axis aswell.
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/hazards.PNG)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/hazards.png)
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
