@@ -167,6 +167,9 @@ GAMEPLAY VIDEO
 
 ### Options Screen
 
+It is the same UI in the main menu as in the pause menu
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/OptionsPause.png) 
+
 ### Level Selection Screen
  
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png) 
