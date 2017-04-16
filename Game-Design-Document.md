@@ -244,9 +244,6 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
 - The icon will have a small pop-up when the attack is used.
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/MainIcons.png)
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/skull.png)
-
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
