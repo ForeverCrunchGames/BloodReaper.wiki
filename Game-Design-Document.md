@@ -222,7 +222,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
  
 #### Item inventory
 
-- Inventory is under the time/score sprites, when ever you get a key or any other item, it goes there.
+- Inventory is at the mid bottom of the screen, when ever you get a key or any other item, it will show for a second and then disappear to keep the screen clear, but if you press pause you will be able to look at them.
 - The icons will be represented as a 2D sprite, and it will have a bouncing animation (very disimulated).
 
 #### Attack icons
