@@ -343,7 +343,7 @@ VIDEO FROM COLLECTING ALL STONES
     - Metallic or Specular
     - Emissive in white (to change the color in unity).
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/door.PNG)
+3D MODEL IMAGE GOES HERE
 
 - Key Model:
   - 1 mesh
@@ -351,13 +351,15 @@ VIDEO FROM COLLECTING ALL STONES
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
 
+3D MODEL IMAGE GOES HERE
+
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
+GAMEPLAY VIDEO GOES HERE
 
 ### Platforms
 
 #### Common platforms design
-
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/platforma.PNG)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/0262de4fdba9f643c02ad0734b725442641d3fad/WikiResources/Tiles_Design_v1.png)
 
