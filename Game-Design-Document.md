@@ -155,8 +155,6 @@ Camera reference: Trine
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mockup_MainMenu.png)
 
-### New Game Screen
-
 ### Options Screen
 
 ### Level Selection Screen
