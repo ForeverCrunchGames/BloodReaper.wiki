@@ -81,14 +81,19 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 # Mechanics
 
 **List of mechanics and dynamics in the game**
+
 - Basic mechanics 
+
   - Moving: the player will be able to move left and right
   - Jumping: basic jump.
   - Basic attack: attack that will kill all the basic enemies with one hit, but it's not enough strong to kill the big ones.
   - Strong attack: attack that will kill all enemies with one hit and also it has a bigger range, so the enemies in the area will be dead aswell. It can kill the big tank enemies too. It has a cooldown so you can't use it repeatedly.
   - Sliding: the player can slide in ramp like terrains. The slide will kill every enemis that you run through that are in your way.
   - Blocking: you can block during a period of 2 seconds while you are pressing the blocking button. When the hability ends, it will have a brieve cooldown so you can use it again.
+
 - Dynamics:
+
+  - Attack while moving: you can attack while you move.
   - Jump attack: attack while jumping. To attack certain points out of your reach. 
   - Jump wall to wall: you can jump from wall to wall while you are sliding on it to get to higher places of the level (or lower).
 
@@ -111,10 +116,13 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
 ## Cameras
-Camera in prespective with a fov of 30 degrees pointing to the player with a side view.
-The camera will follow the player with a smoothly, and it will anticipate to their moviments and map events (triggers)
+
+Camera in perspective with a fov of 30 degrees pointing to the player with a side view.
+The camera will follow the player with a smoothly, and it will anticipate to their moviments and map events (triggers).
 
 Camera reference: Trine
+
+GAMEPLAY VIDEO
 
 ![](http://www.gamershell.com/static/screenshots/1/16608/406590_full.jpg)
 
