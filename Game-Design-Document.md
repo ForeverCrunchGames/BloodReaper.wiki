@@ -363,6 +363,8 @@ GAMEPLAY VIDEO GOES HERE
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/0262de4fdba9f643c02ad0734b725442641d3fad/WikiResources/Tiles_Design_v1.png)
 
+3D MODEL IMAGE GOES HERE
+
 We designed a modular system based in a 3D tiled environment, so all tiles can be combined between them to create many types of islands.
 
 #### Standard Platforms
@@ -374,6 +376,8 @@ We designed a modular system based in a 3D tiled environment, so all tiles can b
 - Prefab: 3 variants of each one with different props (crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include falling) in the same UV (diffuse, normal, spec), 3 variant textures for each level. 
 
+IMAGE/VIDEO GOES HERE
+
 #### Falling platforms
 
 - Logic: Like normal but if the player stays in, the platform will fall exponentially, if player jumps off, the platform will return to it's origin. +Bounce effect on jump in.  
@@ -382,6 +386,8 @@ We designed a modular system based in a 3D tiled environment, so all tiles can b
 - Style: Similar to the previous ones but withe less crystals and less glowing aswell as a little bit decomposed, making them llok inestable.
 - Prefab: 3 variants of each one with different props (very small crystals, rocks, plants...).
 - Texture: 512 x 512 all platforms (include normal) in the same UV (diffuse, normal, spec), 3 variant textures for each level.
+
+IMAGE/VIDEO GOES HERE
 
 ### Destructible props
 
