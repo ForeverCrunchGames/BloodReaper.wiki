@@ -299,11 +299,16 @@ This enemy can hit and open walls that will open hidden locations, so the player
 
 There are 3 keys, each one of them opens a different door. You can have more than one and will difference each other with the color, that will match with the door that opens. Will be a maximum of 3 doors per stage, and a minumun of one, depending on the stage.
 
+GAMEPLAY VIDEO GOES HERE
+
 ### Stones of Knowledge
 
 Theese stones are collectables that you can get in every level.
 There is only one per stage, 3 per level, and at the end of the level you'll see how many you collected.
 When you get all 3 you will unlock a pice of the lore in the form of an ancient rune. In it it will be a text and an image in representation of that piece of history.
+
+GAMEPLAY VIDEO GOES HERE
+VIDEO FROM COLLECTING ALL STONES
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
