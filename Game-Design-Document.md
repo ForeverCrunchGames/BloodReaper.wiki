@@ -397,17 +397,23 @@ There are two kind of destructible elements or props in the game
 
 The trunks will be placed and will serve as a tutorial element for the player. He will be able to destroy them to practice the abilities he learns.
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/trunks.PNG)
+IMAGE OF 3D MODEL
 
-#### Doors/Destroyed house walls
+#### Barricades & destructible walls.
 
 Will have a similar function like the trunks, they will serve as elements to be destroyed to practice abilities or simply to give some atmosphere to the game.
+
+3D MODEL IMAGE 
+GAMEPLAY VIDEO/GIF
 
 #### Fake Walls
 
 Those walls will be placed normally near a charged enemies. Behind these walls it will be hidden keys, as well as hidden objects like [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge), and only the Charged enemy will be able to destroy these walls, so the player must be in back  facing the wall and wait for the creature to charge and then avoid it so the monster will destroy it and then the player will be able to go in it
 
 Will be in a vertical position blocking the path so the player will need to destroy them to keep moving.
+
+3D MODEL IMAGE 
+GAMEPLAY VIDEO/GIF
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
@@ -418,7 +424,7 @@ Will be in a vertical position blocking the path so the player will need to dest
 - **New game:** This is the option that the player will choose if he wants to play the game from the beginning. Will introduce the player with the first cinematic and then with the tutorial. The game will be saved automatically after completing the stage so the player can continue it whenever he wants. 
 If there is a game loaded and you choose the new game option you will delete the previous game that was being played.
 - **Continue Game:** Will load the game at the beginning of the stage where the player was before he left.
-- **Select LvL** This is an option for the player that only wants to play certain levels to get maximum punctuation, or to repeat stages to get better scores.
+- **Select LvL** This is an option for the player that only wants to play certain levels to get maximum punctuation, or to repeat stages to get better scores. You will have unlocked all levels since the very first time you play the game, but without punctuations or collectables. 
 
 _**NOTE:**_ When it comes to the punctuation and collectables, once the player gets it for the first time he doesn't loose it if he begins new game, that doesn't change the fact of the score.
 
