@@ -47,7 +47,7 @@ Plataformer, Hack & Slash
 #### Aesthetic:
 Cartoon 3D
 #### Adjectives: 
-Bloody, Fast, Fantasy, Floating Islands
+Bloody, Fast, Fantasy, Floating Islands, Hack 'n' Slash.
 #### Target: 
 International, +16 ([PEGI](http://www.pegi.info/en/index))
 #### Plataforms: 
