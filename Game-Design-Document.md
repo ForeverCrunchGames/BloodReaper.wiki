@@ -207,6 +207,10 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - When the player gets hit, a blood spark arises from the life bar (sprite effect) and shakes for short period of time.
 - The sword of the player is connected to the amount of life that he has, as more life more the sword glows.. 
 
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/swordSpritesheet.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hitsword.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hand.png)
+
 #### Time & Score
 
 - Sprite 2D, non-diegetic.
@@ -228,15 +232,9 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 - Every attack has a cooldown that is seen in the icon as a clock transition, that will make the icon darker untill the transition finishes.
 - The icon will have a small pop-up when the attack is used.
 
-![Attack Icons](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/UI_Gameplay_02.png)
-
-#### SpriteSheets
-
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/MainIcons.png)
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/swordSpritesheet.png)
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/skull.png)
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hitsword.png)
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hand.png)
+
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
