@@ -160,7 +160,7 @@ Camera reference: Trine
 ### Level Selection Screen
  
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Mocap_Menus_01.png) 
-
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/SceneSelection_Menu.png)
 
 ### Screens flow
 
@@ -192,6 +192,8 @@ Camera reference: Trine
 #### MockUp 04
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Maquetado_Ingame.png)
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/mocap_ingame_02.png)
+#### MockUp 05
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/master/WikiResources/Gameplay_04.png)
 
 ### Life Bar
 
