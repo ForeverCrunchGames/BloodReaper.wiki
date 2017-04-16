@@ -139,7 +139,7 @@ Camera reference: Trine
 * KeyBoard
   * ENTERE/SPACE to select
   * BACKWARDS/ESCAPE to go to previos screen.
-  * W/A/S/D and arrows to move through the buttons
+  * W/A/S/D and ARROWS to move through the buttons
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
