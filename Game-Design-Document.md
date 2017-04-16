@@ -343,8 +343,6 @@ VIDEO FROM COLLECTING ALL STONES
     - Metallic or Specular
     - Emissive in white (to change the color in unity).
 
-3D MODEL IMAGE GOES HERE
-
 - Key Model:
   - 1 mesh
   - Style: each one with a diferent color (3 types).
