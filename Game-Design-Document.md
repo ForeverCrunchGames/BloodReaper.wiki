@@ -1,3 +1,5 @@
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/title%20copia.png)
+
 # Index
 
 * [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
