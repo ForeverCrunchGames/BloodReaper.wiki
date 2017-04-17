@@ -419,9 +419,9 @@ GAMEPLAY VIDEO/GIF
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-## Modes
+# Modes
 
-### Campaign Mode
+## Campaign Mode
 
 - **New game:** This is the option that the player will choose if he wants to play the game from the beginning. Will introduce the player with the first cinematic and then with the tutorial. The game will be saved automatically after completing the stage so the player can continue it whenever he wants. 
 If there is a game loaded and you choose the new game option you will delete the previous game that was being played.
@@ -432,9 +432,9 @@ _**NOTE:**_ When it comes to the punctuation and collectables, once the player g
 
 If the player wants to get the 3 stars will have to make a high score, and get the 3 collectables in the same game, even if he get it before (because it's a piece of lore, once you get it you don't necessary have to get it again, only if you want to beat the previous score).
 
-### Arcade Mode
+## Arcade Mode
 
-#### **King of the Hill** 
+### **King of the Hill** 
 
 Is a 1v1 gamemode where the player must hold a single checkpoint for a period of 1 minute.
 The time cumulative, so if the player is holding it, for example, for 12 seconds and then gets killed, he will have 12 seconds in his score. Also there will be some Melee Basic Enemies that will spawn randomly tu put a little bit of a challenge and to help the player that's not controling the spawn to gain a little bit of extra life.
