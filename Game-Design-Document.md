@@ -349,7 +349,9 @@ VIDEO FROM COLLECTING ALL STONES
   - Max. 300 tris
   - Textures: same materials and UV set as the door.
 
-3D MODEL IMAGE GOES HERE
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/doorViewport.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/doorInGame.png)
+
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
