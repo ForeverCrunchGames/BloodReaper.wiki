@@ -91,7 +91,6 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   - Basic attack: attack that will kill all the basic enemies with one hit, but it's not enough strong to kill the big ones.
   - Strong attack: attack that will kill all enemies with one hit and also it has a bigger range, so the enemies in the area will be dead aswell. It can kill the big tank enemies too. It has a cooldown so you can't use it repeatedly.
   - Sliding: the player can slide in ramp like terrains. The slide will kill every enemis that you run through that are in your way.
-  - Blocking: you can block during a period of 2 seconds while you are pressing the blocking button. When the hability ends, it will have a brieve cooldown so you can use it again.
 
 - Dynamics:
 
