@@ -115,7 +115,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ### Keyboard
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/keyboard.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/KEYBOARD.png)
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
