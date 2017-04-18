@@ -322,6 +322,8 @@ VIDEO FROM COLLECTING ALL STONES
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
+***
+
 # Level Mechanics
 
 ## Doors System
