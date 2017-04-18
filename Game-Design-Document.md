@@ -227,11 +227,12 @@ It is the same UI in the main menu as in the pause menu.
 - When life is lower it will shake so the player will notice that he needs to heal aswell as more sounds and animation.
 The screen will be more grey as the player gets hurt and the borders of the screen will get more red aswell.
 - When the player gets hit, a blood spark arises from the life bar (sprite effect) and shakes for short period of time.
-- The sword of the player is connected to the amount of life that he has, as more life more the sword glows.. 
+- The sword of the player is connected to the amount of life that he has, as more life more the sword glows.
 
+
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hand.png)
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/swordSpritesheet.png)
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hitsword.png)
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/hand.png)
 
 #### Time & Score
 
