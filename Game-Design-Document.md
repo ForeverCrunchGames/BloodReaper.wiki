@@ -109,7 +109,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xbox.png)
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/ps4LOGO.png)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/psLOGO.png)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/ps4.png)
 
