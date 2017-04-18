@@ -99,11 +99,11 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
   - Jump attack: attack while jumping. To attack certain points out of your reach. 
   - Jump wall to wall: you can jump from wall to wall while you are sliding on it to get to higher places of the level (or lower).
 
-## Controls
+# Controls
 
+## Gameplay Controls
 
-
-### Xbox ONE/360 controls
+### Xbox ONE/360
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xbox.png)
 
@@ -117,7 +117,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-## Cameras
+# Cameras
 
 Camera in perspective with a fov of 30 degrees pointing to the player with a side view.
 The camera will follow the player with a smoothly, and it will anticipate to their moviments and map events (triggers).
