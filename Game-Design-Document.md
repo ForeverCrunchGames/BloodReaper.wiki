@@ -105,15 +105,15 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ## Gameplay Controls
 
-### Xbox ONE/360
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xboxLOGO.png)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xbox.png)
 
-### PS4/PS3
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/ps4LOGO.png)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/ps4.png)
 
-### Keyboard
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Key&Mouse.png)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/KEYBOARD.png)
 
