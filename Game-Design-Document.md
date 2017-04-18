@@ -105,7 +105,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ## Gameplay Controls
 
-![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xboxLOGO.png =24x48)
+![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xboxLOGO.png)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xbox.png)
 
