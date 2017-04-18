@@ -101,7 +101,7 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ## Controls
 
-**The player will be able to change the configuration of the controls in the main menu, but those ones are the main that will come the first time you open the game.**
+
 
 ### Xbox ONE/360 controls
 
