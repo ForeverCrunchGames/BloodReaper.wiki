@@ -5,22 +5,22 @@
 * [Introduction](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#introduction)
   
 * [Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#mechanics)
- * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
- * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
+  * [Cameras](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#cameras)
+  * [Controls](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#controls)
 
 * [Menus/Flow](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#menus-and-flow)
 
 * [Game Elements](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#game-elements)
- * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
- * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
- * [Hazards](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
- * [Items](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#items)
-    * [Keys](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#keys)
-    * [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge)
- * [Level Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
-    * [Doors System](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#doors-system)
-    * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
-    * [Destructible Props](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#destructible-props)
+  * [User Interface](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#user-interface)
+  * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
+  * [Hazards](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
+  * [Items](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#items)
+     * [Keys](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#keys)
+     * [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge)
+* [Level Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
+  * [Doors System](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#doors-system)
+  * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
+  * [Destructible Props](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#destructible-props)
 
  * [Modes](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#modes)
 
@@ -205,6 +205,7 @@ It is the same UI in the main menu as in the pause menu.
 # Game Elements
 
 ## User Interface
+
 ### Gameplay
 
 #### MockUp 01
@@ -265,7 +266,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-## Enemies
+# Enemies
 
 - **Enemy Melee:** this enemy is small, fast and weak and easy to kill (with only one hit). It will follow the player and attack when it gets into his range.
 It's slower that the player so he can run them out if he doesn't wants to fight them 
