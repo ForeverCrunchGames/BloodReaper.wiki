@@ -264,7 +264,7 @@ The screen will be more grey as the player gets hurt and the borders of the scre
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-# Enemies
+## Enemies
 
 - **Enemy Melee:** this enemy is small, fast and weak and easy to kill (with only one hit). It will follow the player and attack when it gets into his range.
 It's slower that the player so he can run them out if he doesn't wants to fight them 
