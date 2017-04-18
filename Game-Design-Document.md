@@ -15,8 +15,7 @@
   * [Enemies](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#enemies)
   * [Hazards](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#hazards)
   * [Items](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#items)
-     * [Keys](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#keys)
-     * [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge)
+
 * [Level Mechanics](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#level-mechanics)
   * [Doors System](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#doors-system)
   * [Platforms](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#platforms)
