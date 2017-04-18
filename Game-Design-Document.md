@@ -322,9 +322,9 @@ VIDEO FROM COLLECTING ALL STONES
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
-## Level Mechanics
+# Level Mechanics
 
-### Doors System
+## Doors System
 
 - Logic:
   - If player gets one of the keys, it plays a sound, and it goes to the inventory UI.
@@ -367,9 +367,9 @@ VIDEO FROM COLLECTING ALL STONES
 
 GAMEPLAY VIDEO GOES HERE
 
-### Platforms
+## Platforms
 
-#### Common platforms design
+### Common platforms design
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/0262de4fdba9f643c02ad0734b725442641d3fad/WikiResources/Tiles_Design_v1.png)
 
@@ -377,7 +377,7 @@ GAMEPLAY VIDEO GOES HERE
 
 We designed a modular system based in a 3D tiled environment, so all tiles can be combined between them to create many types of islands.
 
-#### Standard Platforms
+### Standard Platforms
 
 - Logic: Simple platform with a predefined path. + Bounce effect when jumping on it (gravity effect).
 - Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
@@ -388,7 +388,7 @@ We designed a modular system based in a 3D tiled environment, so all tiles can b
 
 IMAGE/VIDEO GOES HERE
 
-#### Falling platforms
+### Falling platforms
 
 - Logic: Like normal but if the player stays in, the platform will fall exponentially, if player jumps off, the platform will return to it's origin. +Bounce effect on jump in.  
 - Mesures: 2 models, (2, 1, 1) and (4, 1, 1). 
@@ -399,24 +399,24 @@ IMAGE/VIDEO GOES HERE
 
 IMAGE/VIDEO GOES HERE
 
-### Destructible props
+## Destructible props
 
 There are two kind of destructible elements or props in the game
 
-#### Trunks
+### Trunks
 
 The trunks will be placed and will serve as a tutorial element for the player. He will be able to destroy them to practice the abilities he learns.
 
 IMAGE OF 3D MODEL
 
-#### Barricades & destructible walls.
+### Barricades & destructible walls.
 
 Will have a similar function like the trunks, they will serve as elements to be destroyed to practice abilities or simply to give some atmosphere to the game.
 
 3D MODEL IMAGE 
 GAMEPLAY VIDEO/GIF
 
-#### Fake Walls
+### Fake Walls
 
 Those walls will be placed normally near a charged enemies. Behind these walls it will be hidden keys, as well as hidden objects like [Stones of knowledge](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#stones-of-knowledge), and only the Charged enemy will be able to destroy these walls, so the player must be in back  facing the wall and wait for the creature to charge and then avoid it so the monster will destroy it and then the player will be able to go in it
 
