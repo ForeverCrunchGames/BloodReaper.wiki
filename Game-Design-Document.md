@@ -146,18 +146,19 @@ GAMEPLAY VIDEO
 
 * Xbox One/360 
   * A to select
-  * B to go to previos screen.
-  * Joystick and arrows to move through the buttons
+  * B to go back.
+  * JOYSTICK and ARROWS to select option/buttons.
 
 * PS4/3
   * X to select
-  * O to go to previos screen.
-  * Joystick and arrows to move through the buttons
+  * O to go back.
+  * JOYSTICK and ARROWS to select option/button.
 
 * KeyBoard
   * ENTERE/SPACE to select
-  * BACKWARDS/ESCAPE to go to previos screen.
-  * W/A/S/D and ARROWS to move through the buttons
+  * BACKWARDS/ESCAPE to go back.
+  * W/A/S/D and ARROWS to select option/button.
+  * MOUSE to move and select option/button.
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
