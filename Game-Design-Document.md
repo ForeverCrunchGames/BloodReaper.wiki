@@ -99,9 +99,23 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 
 ***
 
-# Controls
+## Cameras
 
-## Gameplay Controls
+Camera in perspective with a fov of 30 degrees pointing to the player with a side view.
+The camera will follow the player with a smoothly, and it will anticipate to their moviments and map events (triggers).
+
+Camera reference: Trine
+
+GAMEPLAY VIDEO
+
+![](http://www.gamershell.com/static/screenshots/1/16608/406590_full.jpg)
+
+[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
+
+
+## Controls
+
+### Gameplay Controls
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/xboxLOGO.png)
 
@@ -118,21 +132,6 @@ Lidric, the best bounty hunter in the region gets involved in an adventure plent
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/Key&Mouse.png)
 
 ![](https://github.com/ForeverCrunchGames/BloodReaper/blob/develop/WikiResources/KEYBOARD.png)
-
-[Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
-
-***
-
-# Cameras
-
-Camera in perspective with a fov of 30 degrees pointing to the player with a side view.
-The camera will follow the player with a smoothly, and it will anticipate to their moviments and map events (triggers).
-
-Camera reference: Trine
-
-GAMEPLAY VIDEO
-
-![](http://www.gamershell.com/static/screenshots/1/16608/406590_full.jpg)
 
 [Return to index](https://github.com/ForeverCrunchGames/BloodReaper/wiki/Game-Design-Document#index)
 
